@@ -1,6 +1,6 @@
 ---
-title: Free & Low-Cost Services for Charities
-description: Free and discounted Cisco and general networking engineering, plus Python-based network automation, from Nautomation Prime for registered UK charities and Community Interest Companies.
+title: Free Help for Charities
+description: Free Cisco and general networking engineering, plus Python-based network automation, from Christopher Davies for registered UK charities and Community Interest Companies.
 tags:
   - Charity
   - Foundation
@@ -12,9 +12,9 @@ tags:
 
 <p class="np-eyebrow">Cisco and general networking engineering, plus Python-based network automation, for registered UK charities and CICs</p>
 
-## Free & Low-Cost Services for Charities
+## Free Help for Charities
 
-Through the Nautomation Prime Foundation, Christopher Davies offers a limited amount of free and heavily discounted networking engineering time to registered UK charities and Community Interest Companies (CICs) each year. This covers both hands-on Cisco and general networking engineering (design, troubleshooting, configuration, upgrades) and Python-based Cisco network automation — whichever your charity actually needs.
+Through the Nautomation Prime Foundation, Christopher Davies offers a limited amount of free networking engineering time to registered UK charities and Community Interest Companies (CICs) each year. This covers both hands-on Cisco and general networking engineering (design, troubleshooting, configuration, upgrades) and Python-based Cisco network automation — whichever your charity actually needs.
 
 <div class="np-action-row" markdown>
 
@@ -26,29 +26,29 @@ Through the Nautomation Prime Foundation, Christopher Davies offers a limited am
 
 <ul class="np-signal-list">
   <li>Registered UK charities and CICs only</li>
-  <li>Capacity-limited, scheduled around contract commitments</li>
+  <li>Capacity-limited, given in my own time</li>
   <li>Delivered under a written, capped-liability scope agreement</li>
 </ul>
 
 </div>
 
-!!! note "Scheduled around contract work"
-    My main work is contract engagements, so charity work is scheduled around those commitments. Applications are reviewed in the order received, and I'll tell you honestly when I could start.
+!!! note "Scheduled around my day job"
+    This is volunteering, so it's scheduled around my work. Applications are reviewed in the order received, and I'll tell you honestly when I could start.
 
 !!! warning "This is not a registered charity giving scheme"
-    This offer is made directly by Christopher Davies out of his own working capacity. It is not made by, or on behalf of, a registered charity, and no charitable tax treatment or Gift Aid applies to it. See [Foundation Legal Status & Governance](../legal/foundation-status.md) for the full legal position.
+    This offer is made directly by Christopher Davies in his own time. It is not made by, or on behalf of, a registered charity, and no charitable tax treatment or Gift Aid applies to it. See [Foundation Legal Status & Governance](../legal/foundation-status.md) for the full legal position.
 
 ---
 
 ## What's on offer
 
-Several kinds of help are available, on their own or combined, depending on what your charity actually needs — all free or low-cost:
+Several kinds of help are available, on their own or combined, depending on what your charity actually needs, and all of them are free:
 
 <div class="grid cards" markdown>
 
 -   ### Advice & improvement recommendations
 
-    A review of your existing network — Cisco or otherwise — with plain-English, written recommendations on what to fix, replace, or improve, and why. This is assessment and advice only: nothing is changed on your infrastructure as part of it, which keeps it the lowest-risk, easiest-to-offer option and is usually free.
+    A review of your existing network — Cisco or otherwise — with plain-English, written recommendations on what to fix, replace, or improve, and why. This is assessment and advice only: nothing is changed on your infrastructure as part of it, which keeps it the lowest-risk, easiest-to-offer option.
 
 -   ### Cisco and general networking engineering
 
@@ -56,17 +56,13 @@ Several kinds of help are available, on their own or combined, depending on what
 
 -   ### Python-based network automation
 
-    The same automation work Nautomation Prime delivers commercially, scaled to a charity's size: a CDP or access-switch audit, a configuration backup script, or a short piece of automation that solves a clearly defined, bounded problem.
-
--   ### Discounted larger engagements
-
-    Where a charity's need — advice, hands-on engineering, automation, or a mix — is larger than a single free engagement can cover, work is quoted at a substantially reduced day rate against the standard [Services](../services/index.md) pricing, subject to capacity.
+    Automation scaled to a charity's size: a CDP or access-switch audit, a configuration backup script, or a short piece of automation that solves a clearly defined, bounded problem.
 
 </div>
 
 Every tutorial, deep dive, and guide in the [Learning Hub](./resources.md) is also already free to any charity, staff member, volunteer, or trustee — no application needed.
 
-What is **not** included: ongoing managed support, 24/7 or emergency response, hardware or licence costs, or work on infrastructure that a charity's own IT provider has not agreed to. Advice and recommendations are provided in good faith based on what's found during the review, but it remains the charity's decision, and its own responsibility, whether and how to act on them. On-site visits are considered case by case and may be limited by location; remote-first delivery is the default. Nautomation Prime is a single-person practice; it cannot commit to response times or availability guarantees under this offer.
+What is **not** included: ongoing managed support, 24/7 or emergency response, hardware or licence costs, or work on infrastructure that a charity's own IT provider has not agreed to. Advice and recommendations are provided in good faith based on what's found during the review, but it remains the charity's decision, and its own responsibility, whether and how to act on them. On-site visits are considered case by case and may be limited by location; remote-first delivery is the default. This is one person volunteering, so I cannot commit to response times or availability guarantees under this offer.
 
 ---
 
@@ -97,13 +93,13 @@ Applications are reviewed in the order received. Preference may be given to smal
 This section applies specifically to charity-services engagements delivered under this page, in addition to the site-wide [Terms of Use](../legal/terms-of-use.md) and [Disclaimer](../legal/disclaimer.md).
 
 - **Basis of work.** Work is carried out with reasonable skill and care, strictly within the scope agreed in writing before work starts. Nautomation Prime does not warrant that any script, configuration, or advice is fit for a purpose beyond that agreed scope.
-- **Liability cap.** For any free engagement delivered under this offer, the primary remedy is re-performing or correcting the specific work delivered. Beyond that, Christopher Davies' total liability to the charity is proposed to be capped at a figure confirmed in the written scope agreement for that engagement, reflecting that no fee is charged. For discounted paid engagements, liability is capped at the **total fees paid** for that engagement, unless a different figure is agreed in writing beforehand. The final figure for each engagement is set out in that engagement's scope agreement before work starts.
+- **Liability cap.** For any free engagement delivered under this offer, the primary remedy is re-performing or correcting the specific work delivered. Beyond that, Christopher Davies' total liability to the charity is proposed to be capped at a figure confirmed in the written scope agreement for that engagement, reflecting that no fee is charged. The final figure for each engagement is set out in that engagement's scope agreement before work starts.
 - **Limits on the cap itself.** Nothing in this offer excludes or limits liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, or for any other liability that cannot lawfully be excluded or limited under English law. Under the Unfair Contract Terms Act 1977, a term restricting liability for negligence is effective only so far as it satisfies the requirement of reasonableness in section 11 of that Act. A cap agreed under this offer is therefore what is proposed and agreed between the parties, not a representation that a court would enforce it in every circumstance.
 - **Insurance.** No professional indemnity or public liability insurance level is represented on this page, and none should be assumed. Charities should confirm current insurance arrangements before agreeing to any engagement involving production infrastructure, and should not proceed with changes to critical systems without their own backups and change-approval process in place.
-- **Your responsibilities.** The named IT/network contact remains responsible for authorising changes, retaining backups, and testing outcomes in the charity's own environment. Charities remain fully responsible for their own regulatory, safeguarding, and data protection obligations; Nautomation Prime is a technical services provider, not a data controller or processor for your organisation's own systems unless a separate written agreement says otherwise.
+- **Your responsibilities.** The named IT/network contact remains responsible for authorising changes, retaining backups, and testing outcomes in the charity's own environment. Charities remain fully responsible for their own regulatory, safeguarding, and data protection obligations; Christopher Davies is a volunteer, not a data controller or processor for your organisation's own systems unless a separate written agreement says otherwise.
 - **Data we collect from applicants.** Application details (organisation name, registration number, contact details, description of need) are handled exactly as described in the [Privacy Policy](../legal/privacy-policy.md) — used only to assess and deliver the request, not for marketing, and not shared with third parties.
-- **Right to decline or withdraw.** Christopher may decline an application, or pause this offer entirely, at any time and without giving a reason — most commonly due to capacity, but also where a request falls outside what can be safely or lawfully delivered by a single practitioner.
-- **This is not legal advice.** This page describes the commercial terms of a free/discounted offer. It is not a substitute for your own charity's legal, safeguarding, or data protection advice, and Nautomation Prime does not provide legal advice as part of this offer.
+- **Right to decline or withdraw.** Christopher may decline an application, or pause this offer entirely, at any time and without giving a reason — most commonly due to capacity, but also where a request falls outside what can be safely or lawfully delivered by one person.
+- **This is not legal advice.** This page describes the terms of a free offer. It is not a substitute for your own charity's legal, safeguarding, or data protection advice, and Nautomation Prime does not provide legal advice as part of this offer.
 
 ---
 
@@ -111,12 +107,11 @@ This section applies specifically to charity-services engagements delivered unde
 
 ### Ready to apply, or need something different?
 
-If your organisation isn't a registered charity or CIC but still needs low-cost help, see the [small project packages](../smb/index.md) or [consultancy overview](../services/index.md) instead — or [get in touch](../contact.md) and ask.
+If your organisation isn't a registered charity or CIC, the [Academy](../academy/index.md) and the [Script Library](../scripts/index.md) are free for anyone to use.
 
 <div class="np-action-row" markdown>
 
 [Apply for Charity Support](mailto:enquiries@nautomationprime.io?subject=Charity%20Support%20Application){.md-button .md-button--primary}
-[Small Projects by Enquiry](../smb/index.md){.md-button}
 [Contact Nautomation Prime](../contact.md){.md-button}
 
 </div>

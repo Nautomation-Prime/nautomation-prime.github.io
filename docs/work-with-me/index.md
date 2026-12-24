@@ -1,8 +1,8 @@
 ---
-title: Work With Me
+title: Professional Profile
 hide:
   - title
-description: Christopher Davies is available for Cisco network automation and senior network engineering contracts — fully remote, or hybrid within reach of Leek, Staffordshire.
+description: The professional profile of Christopher Davies, a Cisco network automation engineer. Experience, skills and CV. Available for contract roles, fully remote or hybrid within reach of Leek, Staffordshire.
 tags:
   - Contract
   - Network Automation Engineer
@@ -13,11 +13,11 @@ tags:
 
 <div class="np-hero" markdown>
 
-<p class="np-eyebrow">Available for contract engagements</p>
+<p class="np-eyebrow">Available for contract roles</p>
 
-## Work with me
+## Professional profile
 
-I'm Christopher Davies, a Cisco network engineer with 10+ years of enterprise experience and hands-on automation skills in Python, RHEL and AWX. I take on contract roles where network automation, or a network that needs to become automatable, is the core of the work.
+I'm Christopher Davies, a Cisco network engineer with 10+ years of enterprise experience and hands-on automation skills in Python, RHEL and AWX. I'm looking for contract roles where network automation, or a network that needs to become automatable, is the core of the work.
 
 <div class="np-action-row" markdown>
 
@@ -31,7 +31,7 @@ I'm Christopher Davies, a Cisco network engineer with 10+ years of enterprise ex
   <li>Fully remote or hybrid</li>
   <li>Based in Leek, Staffordshire</li>
   <li>Inside and outside IR35 roles considered</li>
-  <li>Available for new engagements</li>
+  <li>Available now</li>
 </ul>
 
 </div>
@@ -60,7 +60,7 @@ I'm Christopher Davies, a Cisco network engineer with 10+ years of enterprise ex
 
 - **Fully remote** — my preference. My last two roles were remote-based, with site visits when the work needed them.
 - **Hybrid** — within about an hour of Leek, Staffordshire. That covers Manchester, Stockport, Macclesfield, Stoke-on-Trent, Crewe and Derby. I can travel further when the role is mostly remote with occasional site days.
-- **Start date** — I'm available for new engagements. [Get in touch](mailto:enquiries@nautomationprime.io?subject=Contract%20Role%20Enquiry) for my current earliest start.
+- **Start date** — I'm available for new roles. [Get in touch](mailto:enquiries@nautomationprime.io?subject=Contract%20Role%20Enquiry) for my current earliest start.
 
 ---
 
@@ -72,7 +72,7 @@ These come from my employed roles.
 
 -   ### Zero-touch provisioning in production
 
-    Designed and built a Python zero-touch provisioning script for a multi-site UK manufacturer: new or wiped Catalyst switches download and run it automatically, using site-aware logic, serial-number-based configuration mapping and fallback templates. I'm now extending it to trigger an AWX workflow that finishes the device configuration and registers it in SolarWinds and NetBox.
+    Designed and built a Python zero-touch provisioning script for a multi-site UK manufacturer: new or wiped Catalyst switches download and run it automatically, using site-aware logic, serial-number-based configuration mapping and fallback templates.
 
 -   ### Automation for a national switch rollout
 
@@ -90,6 +90,19 @@ These come from my employed roles.
 
 ---
 
+## Career history
+
+| Role | Organisation | Dates |
+| :--- | :--- | :--- |
+| Network Operations Senior Analyst | Müller UK & Ireland | 2020 – November 2026 |
+| System Infrastructure Specialist / Senior IT Support | Involve Visual Collaboration | 2018 – 2020 |
+| Network & Collaboration Engineer | Autonet Insurance | 2016 – 2018 |
+| 2nd / 3rd Line IT Support and Network Administrator | Autonet Insurance | 2015 – 2016 |
+
+The full detail is in my [CV](../assets/cv/Christopher_Davies_CV.pdf).
+
+---
+
 ## Skills at a glance
 
 | Area | Technologies |
@@ -103,18 +116,12 @@ These come from my employed roles.
 
 ---
 
-## How I work on a contract
+## How I work
 
 - **I work inside your change process.** Pre-flight checks, staged rollout, verification and rollback are how I build automation, not optional extras.
-- **I document as I go.** Whatever I build, your team should be able to run, understand and change it after I leave.
+- **I document as I go.** Whatever I build, the team should be able to run, understand and change it without me.
 - **I'm direct about risk.** If something shouldn't be automated yet, or a plan has a gap, I'll say so early.
-- **You can see how I think before you hire me.** The [Academy](../academy/index.md), the [Govern](../academy/govern/index.md) standards and the [netpipe capstone](../foundation/tutorials/capstone/index.md) set out exactly how I approach production automation. My public code is on [GitHub](https://github.com/Nautomation-Prime).
-
----
-
-## Small fixed-scope projects
-
-Alongside contract work, I take on a limited number of small, fixed-scope automation projects by enquiry, scheduled around existing commitments. See the [small project packages](../smb/index.md) or the [consultancy overview](../services/index.md), then [get in touch](../contact.md).
+- **You can see how I think before we speak.** The [Academy](../academy/index.md), the [Govern](../academy/govern/index.md) standards and the [netpipe capstone](../foundation/tutorials/capstone/index.md) set out exactly how I approach production automation. My public code is on [GitHub](https://github.com/Nautomation-Prime).
 
 ---
 

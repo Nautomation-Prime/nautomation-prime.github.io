@@ -9,23 +9,23 @@ tags:
 
 <div class="np-hero" markdown>
 
-<p class="np-eyebrow">A founder-led platform for transparent, production-grade Cisco automation</p>
+<p class="np-eyebrow">A professional portfolio of transparent, production-grade Cisco automation</p>
 
 ## About Nautomation Prime
 
-Nautomation Prime is where I, Christopher Davies, publish how I build Cisco network automation that teams can actually understand, trust, and own. It brings together a free Academy, the production tools I have built, and the way I work on contract, around one idea: no black-box automation.
+Nautomation Prime is the professional portfolio of Christopher Davies. It's where I publish how I build Cisco network automation that teams can actually understand, trust, and own. It brings together a free Academy, the production tools I have built, and the way I work, around one idea: no black-box automation.
 
 <div class="np-action-row" markdown>
 
 [Explore the Academy](../academy/index.md){.md-button .md-button--primary}
-[Work With Me](../work-with-me/index.md){.md-button}
+[Professional Profile](../work-with-me/index.md){.md-button}
 [Meet Christopher Davies](../founder.md){.md-button}
 [Contact](../contact.md){.md-button}
 
 </div>
 
 <ul class="np-signal-list">
-  <li>Founder-led</li>
+  <li>Personal portfolio</li>
   <li>Enterprise Cisco focus</li>
   <li>Free Academy</li>
   <li>Ownership-first automation</li>
@@ -33,7 +33,7 @@ Nautomation Prime is where I, Christopher Davies, publish how I build Cisco netw
 
 </div>
 
-## What Nautomation Prime does
+## What you'll find here
 
 <div class="grid cards" markdown>
 
@@ -45,13 +45,13 @@ Nautomation Prime is where I, Christopher Davies, publish how I build Cisco netw
 
     Production-hardened tools, explained line by line in the deep dives and free and open source on GitHub.
 
--   ### Work with me
+-   ### Professional profile
 
-    I'm available for contract engagements in Cisco network automation and senior network engineering, and take on small fixed-scope projects by enquiry.
+    My experience, skills and CV. I'm available for contract roles in Cisco network automation and senior network engineering.
 
 </div>
 
-> **Transparency note:** Nautomation Prime is a one-person, founder-led practice that is not yet trading with clients. The work examples on this site come from my employed roles. Where a figure is an illustrative estimate rather than a measured result, it is labelled as one.
+> **About this site:** Nautomation Prime is my personal professional portfolio, not a business. I don't sell services or products through it. The work examples on this site come from my employed roles. Where a figure is an illustrative estimate rather than a measured result, it is labelled as one.
 
 ## Why Nautomation Prime exists
 
@@ -104,11 +104,11 @@ Every script is explained line by line, every design decision documented, and ev
 
 ### 🤝 The Nautomation Prime Foundation
 
-The charity arm. The **[Nautomation Prime Foundation](../foundation/index.md)** sets out [free and low-cost help for charities](../foundation/charity-services.md): Cisco and general networking engineering, infrastructure advice, and Python-based automation for registered UK charities and CICs, scheduled around contract commitments.
+The volunteering side. The **[Nautomation Prime Foundation](../foundation/index.md)** sets out [free help for charities](../foundation/charity-services.md): Cisco and general networking engineering, infrastructure advice, and Python-based automation for registered UK charities and CICs, given in my own time.
 
 ### 🛠️ Nautomation Prime Tools
 
-Production-hardened Python tools for common Cisco automation tasks, free and open source under the Apache License 2.0 on [GitHub](https://github.com/Nautomation-Prime). Tailoring and deployment for your estate are available as paid work.
+Production-hardened Python tools for common Cisco automation tasks, free and open source under the Apache License 2.0 on [GitHub](https://github.com/Nautomation-Prime).
 
 - [CDP Network Audit](../foundation/deep-dives/cdp-audit.md)
 - [Access Switch Port Audit](../foundation/deep-dives/access-switch-audit.md)
@@ -118,9 +118,9 @@ Production-hardened Python tools for common Cisco automation tasks, free and ope
 
 See the [Script Library](../scripts/index.md) for details, and [Coming Soon](../coming-soon/index.md) for the Zero Touch Provisioning work in development.
 
-### 💼 Working with me
+### 💼 Professional profile
 
-I'm available for contract roles, fully remote or hybrid within about an hour of Leek, Staffordshire, and take on small fixed-scope projects by enquiry. See **[Work With Me](../work-with-me/index.md)**.
+I'm available for contract roles, fully remote or hybrid within about an hour of Leek, Staffordshire. See **[Professional Profile](../work-with-me/index.md)**.
 
 ### 🍵 The Space Between
 
@@ -138,13 +138,13 @@ The principles define **how** I build automation (pragmatic, transparent, reliab
 
 ## Who's behind it
 
-**Christopher Davies** — Founder & Principal Network Automation Engineer
+**Christopher Davies** — Network Automation Engineer
 
 A Cisco network engineer with 10+ years of enterprise experience across LAN, WAN, wireless and SD-WAN, and hands-on automation skills in Python, RHEL and AWX. I'm working towards CCNP Enterprise and CCNP Automation.
 
 **[Read my background and story →](../founder.md)**
 
-**Trading status:** Christopher Davies trading as (T/A) Nautomation Prime
+**Status:** Nautomation Prime is my personal professional portfolio, not a business. I don't sell services or products through it.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/christopher-davies-6b345026/){ .md-button }
 [Nautomation Prime on LinkedIn](https://www.linkedin.com/company/nautomationprime){ .md-button }
@@ -157,7 +157,7 @@ Whether you're hiring for a contract role, have a small project in mind, or just
 
 <div class="np-action-row" markdown>
 
-[Work With Me](../work-with-me/index.md){.md-button .md-button--primary}
+[Professional Profile](../work-with-me/index.md){.md-button .md-button--primary}
 [Download CV (PDF)](../assets/cv/Christopher_Davies_CV.pdf){.md-button}
 [Contact](../contact.md){.md-button}
 
@@ -196,9 +196,6 @@ The tools are free and open source under the Apache License 2.0:
 
 - Use, modify and redistribute them, commercially or otherwise
 - Keep the licence and copyright notices
-- Tailoring, deployment and bespoke development are available as paid work
-
-Ownership of code written specifically for a client is set by the engagement agreement.
 
 [View Licensing Details](../legal/licensing.md)
 
@@ -210,9 +207,9 @@ Ownership of code written specifically for a client is set by the engagement agr
 
 Work through [Start Here](../start-here.md), then the [Tutorials](../foundation/tutorials/index.md) and [Technical Deep Dives](../foundation/deep-dives/index.md).
 
-### Hire me
+### Recruiting?
 
-Recruiting for a Cisco automation or network engineering contract? See [Work With Me](../work-with-me/index.md).
+I'm available for Cisco automation and network engineering contract roles. See [Professional Profile](../work-with-me/index.md).
 
 ### Feedback
 
@@ -224,19 +221,19 @@ Found a mistake in a guide, or have an idea for one? [Get in touch](../contact.m
 
 ??? question "Can I download the Nautomation Prime tools?"
 
-    Yes. They are free and open source under the Apache License 2.0 on [GitHub](https://github.com/Nautomation-Prime). If you'd like one tailored or deployed for your estate, see [Work With Me](../work-with-me/index.md).
+    Yes. They are free and open source under the Apache License 2.0 on [GitHub](https://github.com/Nautomation-Prime).
 
 ??? question "Do I need Python installed to run the tools?"
 
-    Not necessarily. Tools can be packaged as [portable bundles](../services/index.md#zero-install-portable-bundles) that run without a Python installation, for restricted enterprise environments where Python may not be permitted. To modify or extend them, you'll need Python 3.10 or later.
+    Not necessarily. Tools can be packaged as portable bundles that run without a Python installation, for restricted enterprise environments where Python may not be permitted. To modify or extend them, you'll need Python 3.10 or later.
 
 ??? question "What's the difference between tutorials, deep dives, and the PRIME Framework?"
 
     **[Tutorials](../foundation/tutorials/index.md)** teach you to build automation yourself with step-by-step guides. **[Deep Dives](../foundation/deep-dives/index.md)** explain production-grade tools line by line so you understand how they work. The **[PRIME Framework](../prime-framework/index.md)** is the method I use to take automation from opportunity to team ownership.
 
-??? question "Can you automate my specific network?"
+??? question "Do you offer services or consultancy?"
 
-    Possibly. I take on contract roles and small fixed-scope projects. [Email me](mailto:enquiries@nautomationprime.io) with what you need, or see [Work With Me](../work-with-me/index.md).
+    No. Nautomation Prime is my professional portfolio, not a business. The tools and guides are free to use yourself. If you're recruiting for a role, see my [Professional Profile](../work-with-me/index.md).
 
 ??? question "Are the tools locked to Cisco?"
 

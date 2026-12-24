@@ -1,20 +1,18 @@
 ---
 title: Contact
-description: Contact Christopher Davies about a contract role, a small fixed-scope automation project, or charity support.
+description: Contact Christopher Davies about a contract role, the Academy and tools, or free help for a charity.
 tags:
   - Contact
-  - Discovery
-  - Services
-  - Consulting
+  - Recruitment
 ---
 
 <div class="np-hero" markdown>
 
-<p class="np-eyebrow">Contract roles, small fixed-scope projects, or charity support</p>
+<p class="np-eyebrow">Contract roles, questions and feedback, or charity support</p>
 
 ## Contact
 
-Use this page to get in touch about a contract role, a small automation project, or anything else, without guessing what to write first.
+Use this page to get in touch about a role, a guide or tool on this site, or anything else, without guessing what to write first.
 
 <div class="np-action-row" markdown>
 
@@ -27,9 +25,8 @@ Use this page to get in touch about a contract role, a small automation project,
 
 <ul class="np-signal-list">
   <li>Response in 24-48 hours</li>
-  <li>NDA available on request</li>
-  <li>No-pressure initial discussion</li>
-  <li>UK-based, founder-led delivery</li>
+  <li>Based in Leek, Staffordshire</li>
+  <li>Fully remote or hybrid roles</li>
 </ul>
 
 </div>
@@ -44,35 +41,23 @@ Use this page to get in touch about a contract role, a small automation project,
 
     [Email about a contract role](mailto:enquiries@nautomationprime.io?subject=Contract%20Role%20Enquiry) · [See how I work](work-with-me/index.md)
 
--   ### Automation project
-
-    Best if you want to discuss a specific automation challenge, inherited tooling, or whether the problem is worth automating at all. Projects are taken on by enquiry, around contract commitments.
-
-    [Discuss a project](mailto:enquiries@nautomationprime.io?subject=Automation%20Project%20Enquiry)
-
 -   ### General enquiry
 
-    Best if you want to ask about enterprise services, delivery options, pricing ranges, timelines, or technical fit before booking time.
+    Best if you have a question about a guide, a tool, or anything else on the site, or you've spotted a mistake.
 
     [Send general enquiry](mailto:enquiries@nautomationprime.io?subject=Network%20Automation%20Enquiry)
 
--   ### SMB packages
-
-    Best if you need fixed-scope, fixed-price automation work rather than a broader enterprise engagement.
-
-    [Ask about SMB packages](mailto:enquiries@nautomationprime.io?subject=SMB%20Automation%20Package%20Enquiry)
-
 -   ### Charity support
 
-    Best if you run a registered UK charity or CIC and want to apply for free or low-cost Cisco and general networking engineering, infrastructure advice, or Python-based automation through the Nautomation Prime Foundation.
+    Best if you run a registered UK charity or CIC and want to apply for free Cisco and general networking engineering, infrastructure advice, or Python-based automation through the Nautomation Prime Foundation.
 
     [Apply for charity support](mailto:enquiries@nautomationprime.io?subject=Charity%20Support%20Application)
 
 -   ### LinkedIn
 
-    Best if you want an additional trust signal, prefer an initial social contact, or want to review updates before reaching out.
+    Best if you'd rather connect there first.
 
-    [Visit LinkedIn](https://www.linkedin.com/company/nautomationprime)
+    [Connect on LinkedIn](https://www.linkedin.com/in/christopher-davies-6b345026/)
 
 </div>
 
@@ -80,35 +65,19 @@ Use this page to get in touch about a contract role, a small automation project,
 
 ## What to include in your message
 
-The more specific you are, the more useful the first reply will be. Include as much of the following as you can:
+The more specific you are, the more useful the first reply will be.
 
-- Your environment type and scale, for example branch network, campus, data centre, or mixed estate
-- The operational problem you want to solve, reduce, or de-risk
-- Whether this is a learning need, tooling need, or delivery need
-- Any constraints such as compliance, jump hosts, change windows, or restricted workstations
-- Whether you already have scripts or automation that need rescuing, replacing, or extending
+- **For a role:** the job title, location, IR35 status, duration and rate, and what the team is trying to achieve
+- **For a question or correction:** the page or tool, what you expected, and what happened instead
+- **For charity support:** the details listed on the [Free Help for Charities](./foundation/charity-services.md) page
 
 ---
 
 ## What happens next
 
-1. You send an enquiry about a contract role or a project.
+1. You send your message.
 2. I reply within 24-48 hours on UK business days.
 3. For contract roles, the next step is usually a short call about the role and the team.
-4. For projects, the next step is a short, no-obligation conversation about scope and timing, followed by a written scope if the fit is right.
-
----
-
-## Best-fit projects
-
-If you are contacting me about a project rather than a contract role, I'm best suited to teams that are:
-
-- Running Cisco-heavy environments with repetitive, error-prone operational work
-- Under pressure to prove ROI, improve governance, or reduce change risk
-- Inheriting brittle scripts that nobody wants to own
-- Trying to move from ad hoc automation to a sustainable operating model
-
-If you are mainly looking for fixed-price work, start with the [small project packages](./smb/index.md).
 
 ---
 
@@ -116,11 +85,11 @@ If you are mainly looking for fixed-price work, start with the [small project pa
 
 ### Prefer to read first?
 
-If you are not ready to contact anyone yet, start with the methodology and delivery pages first, then come back when you have a clearer view of the problem.
+If you are not ready to contact anyone yet, start with my profile, the Academy or the PRIME Framework, then come back whenever you like.
 
 <div class="np-action-row" markdown>
 
-[Work With Me](./work-with-me/index.md){.md-button .md-button--primary}
+[Professional Profile](./work-with-me/index.md){.md-button .md-button--primary}
 [Go to the Academy](./academy/index.md){.md-button}
 [PRIME Framework](./prime-framework/index.md){.md-button}
 
@@ -141,5 +110,4 @@ If you are not ready to contact anyone yet, start with the methodology and deliv
 - **Email:** [enquiries@nautomationprime.io](mailto:enquiries@nautomationprime.io)
 - **LinkedIn:** [Christopher Davies](https://www.linkedin.com/in/christopher-davies-6b345026/) · [Nautomation Prime](https://www.linkedin.com/company/nautomationprime)
 - **CV:** [Download (PDF)](assets/cv/Christopher_Davies_CV.pdf)
-- **Jurisdiction:** United Kingdom
-- **Business posture:** Founder-led, GDPR-aware, enterprise-oriented
+- **Location:** Leek, Staffordshire, United Kingdom

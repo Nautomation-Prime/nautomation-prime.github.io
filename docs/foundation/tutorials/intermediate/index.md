@@ -555,7 +555,7 @@ These tutorials align with the **[Implement](../../../prime-framework/implement.
 - **🛡️ Reliable:** Built-in error handling, result aggregation, and validation patterns
 
 **Framework Application:**
-When we move from tutorials to consulting engagements, Nornir becomes the foundation of the **Implement** stage—delivering production automation at enterprise scale.
+When you move from tutorials to production work, Nornir becomes the foundation of the **Implement** stage—delivering production automation at enterprise scale.
 
 ---
 

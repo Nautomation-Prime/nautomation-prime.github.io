@@ -1,16 +1,15 @@
 ---
 title: The PRIME Framework
-description: The five-stage method Christopher Davies uses to take Cisco automation from identifying inefficiencies to a team that owns the result, on contract or project work.
+description: The five-stage method Christopher Davies uses to take Cisco automation from identifying inefficiencies to a team that owns the result.
 tags:
   - PRIME Framework
   - Methodology
   - Network Automation
-  - Consulting
 ---
 
 <div class="np-hero" markdown>
 
-<p class="np-eyebrow">How I approach automation work, on contract or on a project</p>
+<p class="np-eyebrow">How I approach automation work</p>
 
 ## The PRIME Framework
 
@@ -19,8 +18,7 @@ The PRIME Framework is the five-stage method I use for turning operational pain 
 <div class="np-action-row" markdown>
 
 [Read the Philosophy](./philosophy.md){.md-button .md-button--primary}
-[Work With Me](../work-with-me/index.md){.md-button}
-[How a Project Runs](../how-we-work.md){.md-button}
+[Professional Profile](../work-with-me/index.md){.md-button}
 
 </div>
 
@@ -187,7 +185,7 @@ The "Measure" stage provides concrete evidence of value, justifying continued in
 
 ### 5. **Builds Capability, Not Dependency**
 
-The "Empower" stage ensures clients aren't dependent on external consultants—they gain skills and confidence.
+The "Empower" stage ensures teams aren't dependent on external help—they gain skills and confidence.
 
 ---
 
@@ -237,20 +235,7 @@ Together, they ensure **value, quality, and sustainability**.
 | Measure | 2-4 weeks | ROI demonstrated |
 | Empower | 1-2 weeks | Team trained & autonomous |
 
-**Total:** 7-13 weeks for most projects
-
-### Investment by Stage
-
-Projects are priced as fixed-fee engagements based on scope and complexity. You can engage for:
-
-- **Full Framework** (all five stages) — Recommended for maximum value and sustainable ROI
-- **Selected Stages** (e.g., Implement + Empower) — When design documentation already exists
-- **Pinpoint Assessment Only** — Understand opportunities before committing to full engagement
-
-**For project pricing, see [Consultancy (by enquiry)](../services/index.md). On a contract, the same stages shape how I plan and deliver the work.**
-
-!!! info "Flexible structure"
-    The stages flex to your timeline and budget. Most projects would take 7-13 weeks, and payment for projects can be structured around milestones.
+**Total:** 7-13 weeks for most projects. The stages flex to the team's timeline and priorities.
 
 ---
 
@@ -270,25 +255,24 @@ Projects are priced as fixed-fee engagements based on scope and complexity. You 
 
 <div class="np-cta-strip" markdown>
 
-### Want this method on your team?
+### See how I use it
 
-I apply the PRIME Framework whether I'm working on contract inside your team or on a fixed-scope project. Start with [Work With Me](../work-with-me/index.md), or read how a [project runs stage by stage](../how-we-work.md).
+The PRIME Framework is how I plan and deliver automation as part of a team. My profile covers the experience behind it, and the Academy shows it in practice.
 
 <div class="np-action-row" markdown>
 
-[Work With Me](../work-with-me/index.md){.md-button .md-button--primary}
-[How a Project Runs](../how-we-work.md){.md-button}
-[Small Projects by Enquiry](../smb/index.md){.md-button}
+[Professional Profile](../work-with-me/index.md){.md-button .md-button--primary}
+[Explore the Academy](../academy/index.md){.md-button}
 
 </div>
 
 </div>
 
-### Typical entry path for a project
+### Where to begin
 
-1. A short conversation to understand operational problems and constraints.
-2. Optional [Pinpoint](./pinpoint.md) assessment to identify the highest-value opportunities.
-3. The full framework or selected stages, depending on your needs.
+1. A conversation with the people doing the work, to understand operational problems and constraints.
+2. A [Pinpoint](./pinpoint.md) assessment to identify the highest-value opportunities.
+3. The full framework or selected stages, depending on what the team needs.
 
 ---
 
@@ -435,9 +419,9 @@ graph TD
     
     If you're unsure about ROI, start with just the "Pinpoint" stage as a standalone assessment.
 
-??? question "How is this different from other consultancies?"
+??? question "How is this different from other approaches?"
 
-    Most consultancies jump straight to implementation without understanding workflows ("Implement-first"). Others provide strategy without execution ("PowerPoint automation").
+    Many automation projects jump straight to implementation without understanding workflows ("Implement-first"). Others provide strategy without execution ("PowerPoint automation").
     
     The PRIME Framework combines **both strategy and execution** in one structure.
 
@@ -447,18 +431,18 @@ graph TD
 
 ??? question "What if my team is new to Python?"
 
-    **You can still use the PRIME Framework.** We offer different engagement tracks:
+    **You can still use the PRIME Framework.** The Empower stage adapts to one of three tracks:
     
     **Track 1: Operational Ownership (No Python Required)**
     
-    - We deliver production-ready automation with comprehensive user documentation
+    - Production-ready automation comes with comprehensive user documentation
     - Focus: Your team learns to **operate** the automation effectively
     - Empowerment: Understanding what automation does, when to run it, how to interpret results
     - Outcome: Reliable automation that reduces manual work, owned operationally by your team
     
     **Track 2: Code-Level Ownership (Python Knowledge Helpful)**
     
-    - We deliver code with line-by-line technical documentation
+    - Code comes with line-by-line technical documentation
     - Focus: Your team learns to **modify and extend** automation
     - Empowerment: Training includes Python fundamentals, code walkthroughs, modification workshops
     - Outcome: Full autonomy—your team writes new automation independently
@@ -470,13 +454,11 @@ graph TD
     - Empowerment: Phased training—operations first, code literacy second, modification third
     - Outcome: Progressive independence as team skills develop
     
-    See [Services: Engagement Tracks](../services/index.md#engagement-tracks-by-technical-capability) for detailed breakdowns.
-    
-    We also offer [beginner tutorials](../foundation/tutorials/beginner/index.md) to help your team build Python foundational skills.
+    The free [beginner tutorials](../foundation/tutorials/beginner/index.md) help a team build Python foundational skills.
 
 ??? question "How do you handle failed automations?"
 
-    The "Measure" stage includes failure analysis and remediation. If automation doesn't deliver expected value, we refine iteratively. The fixed-fee model means we're incentivised to deliver working solutions.
+    The "Measure" stage includes failure analysis and remediation. If automation doesn't deliver expected value, we refine iteratively.
 
 ---
 
@@ -487,7 +469,7 @@ The PRIME Framework takes the guesswork out of network automation, whether you'r
 **Next Steps:**
 
 - **[Understand the principles](./philosophy.md)** — Read the PRIME Philosophy
-- **[Work with me](../work-with-me/index.md)** on contract, or ask about a [small fixed-scope project](../smb/index.md)
+- **[See my professional profile](../work-with-me/index.md)** for the experience behind it
 - **[Learn the foundations](../foundation/tutorials/index.md)** with free tutorials
 - **[Study production tools](../foundation/deep-dives/index.md)** to see the framework in action
 

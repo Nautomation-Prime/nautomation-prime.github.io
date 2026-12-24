@@ -20,10 +20,10 @@ tags:
 A modular Python utility that connects to Cisco switches (optionally through an SSH jump host), collects comprehensive interface details, PoE information, and neighbour presence, then exports a professional, filters-only Excel workbook with a SUMMARY sheet and one sheet per device. Built for production reliability with **YAML-based configuration**, **intelligent fallback parsing**, and **customisable credential management**.
 
 !!! abstract "Free and open source"
-    The **Access Switch Port Audit** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like. If you want it tailored, deployed or extended for your estate, I do that as paid work, on contract or as a fixed-scope project.
+    The **Access Switch Port Audit** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like.
 
 [Get it on GitHub](https://github.com/Nautomation-Prime/Access_Switch_Audit){ .md-button .md-button--primary }
-[Work With Me](../../work-with-me/index.md){ .md-button }
+[Professional Profile](../../work-with-me/index.md){ .md-button }
 
 ---
 
@@ -1561,7 +1561,7 @@ Consistent with the **Nautomation Prime** delivery model, this tool is available
 
 - [📖 Script Library](../../scripts/index.md) — Find the Access Switch Audit tool and other automation scripts
 - [💻 Get it on GitHub](https://github.com/Nautomation-Prime/Access_Switch_Audit) — Free and open source (Apache 2.0)
-- [🤝 Work With Me](../../work-with-me/index.md) — Have it tailored and deployed for your estate
+- [Professional Profile](../../work-with-me/index.md) — My experience, skills and CV
 
 **Learn More:**
 

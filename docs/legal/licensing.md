@@ -4,14 +4,13 @@ This page explains how licensing works for content and code produced by **Nautom
 
 ## 1. Proprietary Content (All Rights Reserved)
 
-The following are **proprietary to Christopher Davies, Trading as Nautomation Prime** and protected under copyright law:
+The following are **proprietary to Christopher Davies** and protected under copyright law:
 
 ### Protected Intellectual Property
 
 - **The PRIME Framework** (Pinpoint → Re-engineer → Implement → Measure → Empower)
 - **The PRIME Philosophy** (five core principles: transparency, measurability, ownership, safety, empowerment)
 - **Nautomation Prime branding** (logos, visual design, brand assets)
-- **Consulting methodologies** and proprietary business processes
 - **[The Space Between](../the-space-between/index.md)** (personal essays and reflections)
 
 ### Usage Rights
@@ -107,23 +106,9 @@ The packaged automation tools are **free and open source** under the **Apache Li
 - Keep the licence and copyright notices (see each repository's `LICENSE` and `NOTICE`)
 - No warranty is provided
 
-Tailoring, deployment, and bespoke development are available as paid work. See [Work With Me](../work-with-me/index.md).
-
 ---
 
-## 5. Contract, Project and Bespoke Work
-
-For contract engagements and commissioned projects, ownership of code written specifically for the client is set by the engagement agreement. Pre-existing Nautomation Prime tools used in the work remain covered by Section 4. Where the agreement does not say otherwise, bespoke code is typically provided under:
-
-- **MIT License** (permissive)
-- **Apache License 2.0** (permissive + patent protection)
-- **Proprietary License** (exclusive to client)
-
-The specific license is negotiated during the project engagement.
-
----
-
-## 6. Summary Table
+## 5. Summary Table
 
 | Content | License | Use Rights |
 | :--- | :--- | :--- |
@@ -135,11 +120,10 @@ The specific license is negotiated during the project engagement.
 | Technical Deep Dives | CC-BY 4.0 | Share, adapt, distribute (with attribution) |
 | Teaching Code Examples & Snippets | Apache 2.0 | Use, modify, distribute (with attribution) |
 | Nautomation Prime Tools | Apache 2.0 | Use, modify, distribute (with attribution) |
-| Contract & Project Deliverables | Custom | Per engagement agreement |
 
 ---
 
-## 7. Quick Reference: What Can I Do With This?
+## 6. Quick Reference: What Can I Do With This?
 
 ### The Tutorial Says "Show Command to Excel" — Can I use it in my course?
 
@@ -158,9 +142,8 @@ Just credit Nautomation Prime and link back if possible.
 
 - Use it in your environment, commercially or otherwise
 - Modify and redistribute it, keeping the licence and copyright notices
-- Ask me to tailor or deploy it as paid work ([Work With Me](../work-with-me/index.md))
 
-### The PRIME Framework — Can I use it in my consulting practice?
+### The PRIME Framework — Can I use it in my own work?
 
 **No.** The PRIME Framework is proprietary. However:
 
@@ -168,13 +151,13 @@ Just credit Nautomation Prime and link back if possible.
 - You can apply similar principles to your own work
 - You cannot republish or rebrand it
 
-To use the PRIME Framework officially, contact us for a partnership or licensing agreement.
+To use the PRIME Framework officially, please ask for permission first.
 
 ---
 
-## 8. Questions?
+## 7. Questions?
 
-For licensing questions, permissions requests, or commercial inquiries:
+For licensing questions, or permissions requests:
 
 📧 **Email:** [enquiries@nautomationprime.io](mailto:enquiries@nautomationprime.io)  
 🔗 **Contact Page:** [About Us](../about/index.md#contact)

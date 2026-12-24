@@ -6,13 +6,14 @@
 
 ## About This Site
 
-This is the home of **Nautomation Prime**—a collection of production-ready network automation tools, technical guides, and consulting services for Cisco infrastructure.
+This is the home of **Nautomation Prime**, the professional portfolio of Christopher Davies: production-ready network automation tools and technical guides for Cisco infrastructure. It is not a business and sells no services.
 
 ### What You'll Find Here
 
 - **📖 Technical Deep Dives** — In-depth explanations of Python automation concepts with real Cisco examples
 - **📚 Script Library** — Open-source, hardened automation tools ready to deploy
-- **🛠️ Services** — Custom automation, portable bundles, and Docker containers
+- **💼 Professional Profile** — Experience, skills and CV
+- **🍵 The Space Between** — Personal essays and reflections
 - **🚀 Start Here** — A five-page path for first-time visitors
 
 ---
@@ -21,7 +22,7 @@ This is the home of **Nautomation Prime**—a collection of production-ready net
 
 - **[📖 View the Site](https://www.nautomationprime.io/)** — Main documentation
 - **[🚀 Start Here](https://www.nautomationprime.io/start-here/)** — First-time visitor guide: five pages, in order
-- **[💬 Contact on LinkedIn](https://www.linkedin.com/company/nautomationprime)** — Reach out for questions or services
+- **[💬 Contact on LinkedIn](https://www.linkedin.com/company/nautomationprime)** — Reach out with questions
 
 ---
 
@@ -77,7 +78,7 @@ Nothing gets deleted to protect the book: the site's free content stays.
 ### Site structure
 
 - **Academy**: the free learning content, in three tracks (Learn, Govern, See it done). Track landing pages live in `docs/academy/`; the articles themselves still live under `docs/foundation/` so existing URLs keep working.
-- **Foundation**: the charity arm only (`docs/foundation/index.md`, `docs/foundation/charity-services.md`, `docs/legal/foundation-status.md`).
+- **Foundation**: free, volunteer help for charities only (`docs/foundation/index.md`, `docs/foundation/charity-services.md`, `docs/legal/foundation-status.md`).
 - **Email capture**: `overrides/partials/email-capture.html`, shown on the homepage and every Academy page. It embeds the Kit sign-up form; configure it under `extra.mailing_list` in `mkdocs.yml`, and keep the Privacy Policy's Mailing List section in step with it.
 
 ---
@@ -98,4 +99,4 @@ See [LICENSE](LICENSE) for details.
 
 ---
 
-> **Mission:** To empower engineers through Python-driven transparency and provide enterprises with hardened automation that eliminates error and accelerates growth.
+> **Mission:** To empower engineers through Python-driven transparency.

@@ -303,28 +303,17 @@ Starts after the final knowledge transfer session.
 
 #### Optional: Extended Guided Transition (Months 3-6)
 
-Quoted separately, for teams that want a longer runway:
+For teams that want a longer runway:
 
 - Monthly office-hours calls
-- Code review of your team's changes
+- Code review of the team's changes
 - Architecture guidance for major extensions
 
 #### After That: Self-Sufficient
 
 - Your team operates and extends the automation independently
-- An optional retainer is available for complex enhancements
 
-#### What Counts as Additional Work
-
-Transition support is advisory. We answer questions, fix defects in what we delivered, and review your team's changes. The following are quoted separately and only go ahead with your written approval:
-
-- New features or workflows
-- Support for new device types or platforms
-- Changes that alter the agreed scope
-- Additional training cohorts
-- Support beyond the included period
-
-Support runs in UK business hours. It is not an on-call or incident-response service; production incidents go through your own incident process.
+Transition support is advisory, and its scope is agreed up front. It is not an on-call or incident-response service; production incidents go through your normal incident process.
 
 ---
 
@@ -504,35 +493,12 @@ Ensure knowledge transfer success:
 
 ---
 
-## 💼 Engagement Options
-
-### Empower as Part of Full PRIME Engagement
-
-Included as Stage 5 when you engage for the complete framework. Typically 2-4 weeks of knowledge transfer sessions, followed by 8 weeks of transition support.
-
-### Standalone Empowerment Service
-
-For organisations with existing automation needing knowledge transfer:
-
-**Fixed Fee:** £4,000 - £7,500 (depending on complexity)
-
-**Includes:**
-
-- 4 remote knowledge transfer sessions of up to 3 hours each, for up to 8 participants
-- Complete documentation package
-- 8 weeks of transition support (email within one UK business day, plus four fortnightly 30-minute office-hours calls)
-- 90-day success check-in
-
-Anything outside this is [additional work](#what-counts-as-additional-work), quoted separately.
-
----
-
 ## 🎓 Learn More
 
 - **[PRIME Framework Overview](./index.md)** — See how all five stages work together
 - **[Previous Stage: Measure](./measure.md)** — Proving the value we've delivered
 - **[Beginner Tutorials](../foundation/tutorials/beginner/index.md)** — Start building Python skills
-- **[Work With Me](../work-with-me/index.md)** — Hire me on contract, or ask about a small project
+- **[Professional Profile](../work-with-me/index.md)** — My experience, skills and CV
 
 ---
 
@@ -554,4 +520,4 @@ By completing the PRIME Framework—**Pinpoint, Re-engineer, Implement, Measure,
 
 ---
 
-[← Previous: Measure](./measure.md) | [Back to PRIME Framework](./index.md) | [Work With Me →](../work-with-me/index.md)
+[← Previous: Measure](./measure.md) | [Back to PRIME Framework](./index.md) | [Professional Profile →](../work-with-me/index.md)

@@ -812,7 +812,7 @@ def test_vlan_automation_with_validation(device):
 
 Ready to integrate PyATS into your actual automation workflow?
 
-**[Building Reliable Automation with PyATS](./building-reliable-automation-with-pyats.md)** — Learn how PyATS integrates with Netmiko, Nornir, and your PRIME Framework engagements.
+**[Building Reliable Automation with PyATS](./building-reliable-automation-with-pyats.md)** — Learn how PyATS integrates with Netmiko, Nornir, and the PRIME Framework.
 
 ---
 

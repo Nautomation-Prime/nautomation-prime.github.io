@@ -523,37 +523,12 @@ Ensure measurement success:
 
 ---
 
-## 💼 Engagement Options
-
-### Measurement as Part of Full PRIME Engagement
-
-Included as Stage 4 when you engage for the complete framework. Typically ongoing over 3-6 months post-deployment.
-
-### Standalone Measurement Service
-
-For organisations with existing automation needing ROI proof:
-
-**Fixed Fee:** £3,500 - £6,000
-
-**Includes:**
-
-- Baseline metrics reconstruction
-- Instrumentation added to the automations agreed at scoping
-- 3 months of performance tracking
-- A monthly performance report and a 60-minute review call each month (three in total)
-- Executive summary report and ROI calculation, presented in one stakeholder session of up to 60 minutes
-- Email questions between reviews answered within two UK business days
-
-**Quoted separately:** instrumenting further automations, additional dashboards or bespoke reports, fixing defects in scripts we did not write, and extending tracking beyond three months. Nothing outside the agreed scope goes ahead without your written approval.
-
----
-
 ## 🎓 Learn More
 
 - **[PRIME Framework Overview](./index.md)** — See how all five stages work together
 - **[Previous Stage: Implement](./implement.md)** — Building the automation we're now measuring
 - **[Next Stage: Empower](./empower.md)** — Knowledge transfer and capability building
-- **[Work With Me](../work-with-me/index.md)** — Hire me on contract, or ask about a small project
+- **[Professional Profile](../work-with-me/index.md)** — My experience, skills and CV
 
 ---
 

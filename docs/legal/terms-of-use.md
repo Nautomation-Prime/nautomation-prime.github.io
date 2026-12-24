@@ -10,8 +10,7 @@ Website content is licensed differently depending on type:
 
 - PRIME Framework and PRIME Philosophy
 - Branding, logos, and visual design
-- Consulting methodologies
-- Business processes
+- Personal essays in [The Space Between](../the-space-between/index.md)
 
 These may not be reproduced, republished, or redistributed without permission.
 
@@ -27,14 +26,7 @@ These may be freely shared, adapted, and republished—with attribution to Nauto
 
 The code examples and snippets published in our tutorials, technical deep dives, and on this website are licenced under the **Apache License 2.0**, unless stated otherwise.
 
-The packaged automation **tools** are free and open source under the **Apache License 2.0**, published on GitHub. Tailoring, deployment, and bespoke development are paid work.
-
-Ownership and licensing of code written specifically for a client are set by the engagement agreement. Where it does not say otherwise, bespoke code is licenced under either:
-
-- **Apache License 2.0**, or  
-- **MIT Licence**  
-
-as agreed during the engagement.
+The packaged automation **tools** are free and open source under the **Apache License 2.0**, published on GitHub.
 
 See the [Licensing page](licensing.md) for full details.
 
@@ -69,7 +61,7 @@ You acknowledge that you use all content **entirely at your own risk** and that 
 
 ## 5. Limitation of Liability
 
-To the maximum extent permitted by law, Christopher Davies trading as Nautomation Prime is **not liable** for any direct, indirect, incidental, consequential, or punitive damages, losses, outages, misconfigurations, data loss, revenue loss, business interruption, or any other harm resulting from:
+To the maximum extent permitted by law, Christopher Davies is **not liable** for any direct, indirect, incidental, consequential, or punitive damages, losses, outages, misconfigurations, data loss, revenue loss, business interruption, or any other harm resulting from:
 
 - Use or misuse of code, scripts, or automation tools  
 - Following guides, examples, or documentation  
@@ -89,7 +81,7 @@ You agree not to:
 
 ## 7. The Nautomation Prime Foundation
 
-The **Nautomation Prime Foundation** section of this site is not a registered charity or Community Interest Company; it is operated directly by Christopher Davies trading as Nautomation Prime. See [Foundation Legal Status & Governance](foundation-status.md) for full detail, and the [Charity Services](../foundation/charity-services.md) page for the specific terms and liability cap that apply to free and discounted engagements delivered to charities.
+The **Nautomation Prime Foundation** section of this site is not a registered charity or Community Interest Company; it is operated directly by Christopher Davies. See [Foundation Legal Status & Governance](foundation-status.md) for full detail, and the [Charity Services](../foundation/charity-services.md) page for the specific terms and liability cap that apply to free help given to charities.
 
 ## 8. Changes to Terms
 

@@ -1,6 +1,6 @@
 ---
 title: Home
-description: Enterprise Cisco Python automation, explained line by line. Free tutorials, production-grade standards and deep dives from Christopher Davies, a Cisco network automation engineer available for contract work.
+description: Enterprise Cisco Python automation, explained line by line. Free tutorials, production-grade standards and deep dives from Christopher Davies, a Cisco network automation engineer. A professional portfolio.
 hide:
   - title
 tags:
@@ -21,12 +21,12 @@ tags:
 
 ## Advanced Cisco network automation your team can actually own
 
-I'm Christopher Davies, a Cisco network automation engineer. Nautomation Prime is where I publish how I build transparent, production-grade Cisco automation: free tutorials, standards and deep dives, with every system explained and every design decision documented. I'm also available for contract work.
+I'm Christopher Davies, a Cisco network automation engineer. Nautomation Prime is my professional portfolio, where I publish how I build transparent, production-grade Cisco automation: free tutorials, standards and deep dives, with every system explained and every design decision documented. I'm also available for contract roles.
 
 <div class="np-action-row" markdown>
 
 [Explore the Academy](./academy/index.md){.md-button .md-button--primary}
-[Available for Contract Work](./work-with-me/index.md){.md-button}
+[Professional Profile](./work-with-me/index.md){.md-button}
 [Build netpipe: the Capstone](./foundation/tutorials/capstone/index.md){.md-button}
 [Meet Christopher Davies](./founder.md){.md-button}
 
@@ -40,7 +40,7 @@ I'm Christopher Davies, a Cisco network automation engineer. Nautomation Prime i
 
 </div>
 
-> **Transparency note:** Nautomation Prime is a one-person, founder-led practice. The work examples on this site come from my employed roles. Where a figure is an illustrative estimate rather than a measured result, it is labelled as one.
+> **About this site:** Nautomation Prime is my personal professional portfolio, not a business. I don't sell services or products through it. The work examples on this site come from my employed roles. Where a figure is an illustrative estimate rather than a measured result, it is labelled as one.
 
 ---
 
@@ -70,7 +70,7 @@ I'm Christopher Davies, a Cisco network automation engineer. Nautomation Prime i
 
 ---
 
-## Learn, build, or work with me
+## Learn, build, or get to know my work
 
 <div class="grid cards" markdown>
 
@@ -86,11 +86,11 @@ I'm Christopher Davies, a Cisco network automation engineer. Nautomation Prime i
 
     [Explore the script library](./scripts/index.md) · [GitHub](https://github.com/Nautomation-Prime)
 
--   ### Work with me
+-   ### Professional profile
 
-    Hire me on contract for Cisco network automation or senior network engineering, fully remote or hybrid. Small fixed-scope projects are available by enquiry.
+    My experience, skills and CV, and the Cisco network automation and senior network engineering roles I'm looking for.
 
-    [Work with me](./work-with-me/index.md)
+    [See my profile](./work-with-me/index.md)
 
 </div>
 
@@ -98,13 +98,13 @@ I'm Christopher Davies, a Cisco network automation engineer. Nautomation Prime i
 
 <div class="np-cta-strip" markdown>
 
-### Looking for a Cisco network automation contractor?
+### Recruiting for a Cisco network automation role?
 
 I'm available for contract roles, fully remote or hybrid within reach of Leek, Staffordshire. Everything on this site shows how I work before you ever speak to me.
 
 <div class="np-action-row" markdown>
 
-[Work With Me](./work-with-me/index.md){.md-button .md-button--primary}
+[Professional Profile](./work-with-me/index.md){.md-button .md-button--primary}
 [Download My CV (PDF)](./assets/cv/Christopher_Davies_CV.pdf){.md-button}
 [Connect on LinkedIn](https://www.linkedin.com/in/christopher-davies-6b345026/){.md-button}
 
@@ -122,7 +122,7 @@ Projects from my employed roles in enterprise networking.
 
 -   ### Zero-touch provisioning in production
 
-    A Python zero-touch provisioning script for a multi-site UK manufacturer that new or wiped Catalyst switches download and run automatically, with site-aware logic, serial-number-based configuration mapping and fallback templates. An AWX extension to finish configuration and register devices in SolarWinds and NetBox is in progress.
+    A Python zero-touch provisioning script for a multi-site UK manufacturer that new or wiped Catalyst switches download and run automatically, with site-aware logic, serial-number-based configuration mapping and fallback templates.
 
 -   ### A national switch rollout, automated
 
@@ -156,7 +156,7 @@ Projects from my employed roles in enterprise networking.
 
 -   ### Everything I build is handed over
 
-    Whether on contract or on a project, the goal is to leave your team with capability, not dependency.
+    The goal is always to leave the team with capability, not dependency.
 
 </div>
 
@@ -185,7 +185,7 @@ Christopher Davies is a network engineer with 10+ years in enterprise infrastruc
 
 <div class="np-section-link-row">
   <a href="./founder.md">Read Christopher's story</a>
-  <a href="./work-with-me/index.md">Work with me</a>
+  <a href="./work-with-me/index.md">Professional profile</a>
   <a href="./assets/cv/Christopher_Davies_CV.pdf">Download CV (PDF)</a>
 </div>
 
@@ -201,15 +201,14 @@ If you're recruiting for a Cisco automation or network engineering contract, I'd
 
 [Contract Role Enquiry](mailto:enquiries@nautomationprime.io?subject=Contract%20Role%20Enquiry){.md-button .md-button--primary}
 [Start Here](./start-here.md){.md-button}
-[Small Projects by Enquiry](./smb/index.md){.md-button}
 
 </div>
 
 ---
 
-## Beyond paid work
+## Giving back
 
-The **[Nautomation Prime Academy](./academy/index.md)** offers free network automation education to anyone, and the **[Nautomation Prime Foundation](./foundation/index.md)** sets out free or low-cost Cisco and general networking engineering, infrastructure advice, and automation help for registered UK charities and CICs, scheduled around contract commitments.
+The **[Nautomation Prime Academy](./academy/index.md)** offers free network automation education to anyone, and the **[Nautomation Prime Foundation](./foundation/index.md)** sets out the free Cisco and general networking help I offer registered UK charities and CICs in my own time.
 
 [Explore the Academy →](./academy/index.md) | [Explore the Foundation →](./foundation/index.md)
 

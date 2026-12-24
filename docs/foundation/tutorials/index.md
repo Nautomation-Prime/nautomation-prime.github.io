@@ -158,4 +158,4 @@ All tutorials assume you have:
 ---
 
 !!! tip "Need help applying this beyond the lab?"
-    If you're moving from tutorials to governed production automation, I'm available for [contract work](../../work-with-me/index.md), and the [PRIME Framework](../../prime-framework/index.md) explains how I approach it.
+    If you're moving from tutorials to governed production automation, the [PRIME Framework](../../prime-framework/index.md) explains how I approach it.

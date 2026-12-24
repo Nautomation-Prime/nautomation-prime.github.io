@@ -50,7 +50,7 @@ The Academy is everything Nautomation Prime publishes for free: tutorials from y
 
 -   ### See it done
 
-    **For someone deciding whether to hire.** Deep dives into finished tools, the PRIME Framework that shapes my work, and how to hire me on contract.
+    **For someone deciding whether to hire.** Deep dives into finished tools, the PRIME Framework that shapes my work, and my professional profile.
 
     [Go to See it done](see-it-done/index.md)
 
@@ -63,7 +63,7 @@ The Academy is everything Nautomation Prime publishes for free: tutorials from y
 All Academy tutorials, deep dives, and guides are published under **Creative Commons Attribution 4.0 (CC-BY)**: you can copy, adapt, and reuse them, including commercially, provided you credit Nautomation Prime. Illustrative code snippets inside that content are licensed under **Apache License 2.0**. Full detail, including what remains proprietary (the PRIME Framework and Philosophy, and premium packaged tools sold through the [Script Library](../scripts/index.md)), is on the [Licensing](../legal/licensing.md) page.
 
 !!! note "Looking for help for a charity?"
-    Free and low-cost engineering for registered UK charities and CICs is offered through the [Nautomation Prime Foundation](../foundation/index.md), which is separate from the Academy.
+    Free engineering help for registered UK charities and CICs is offered through the [Nautomation Prime Foundation](../foundation/index.md), which is separate from the Academy.
 
 ---
 

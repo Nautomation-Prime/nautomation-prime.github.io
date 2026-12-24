@@ -1,6 +1,6 @@
 ---
 title: Script Library
-description: Free, open-source, production-grade Python automation tools for Cisco infrastructure, with paid tailoring and deployment available.
+description: Free, open-source, production-grade Python automation tools for Cisco infrastructure.
 tags:
   - Scripts
   - Tools
@@ -15,7 +15,7 @@ tags:
 This is the **Nautomation Prime Script Library**: the production-grade, hardened Python tools I have built for enterprise Cisco estates. Each one has a free deep dive that explains exactly how it works.
 
 !!! abstract "Free and open source"
-    Every tool here is released under the Apache License 2.0. [Get them on GitHub](https://github.com/Nautomation-Prime) and use, change and share them however you like. If you want a tool tailored, deployed or extended for your estate, I do that as paid work, on [contract](../work-with-me/index.md) or as a [fixed-scope project](../smb/index.md).
+    Every tool here is released under the Apache License 2.0. [Get them on GitHub](https://github.com/Nautomation-Prime) and use, change and share them however you like.
 
 !!! warning "Python Prerequisite"
     This site focuses on applying Python to network automation. I assume familiarity with core Python concepts (variables, functions, loops, exceptions, and file I/O). If you're new to Python, complete a fundamentals course first, then return here.
@@ -150,7 +150,6 @@ Ready to build custom solutions:
 1. Review all [Deep Dives](../foundation/deep-dives/index.md) for architectural patterns
 2. Study [Cisco Compliance Audit Deep Dive](../foundation/deep-dives/cisco-compliance-audit.md) — policy-driven compliance with remediation generation
 3. Read the [PRIME Framework](../prime-framework/index.md) for how I take automation from idea to team ownership
-4. Want a tool deployed in your estate? See [Work With Me](../work-with-me/index.md)
 
 ---
 
@@ -226,12 +225,6 @@ For issues, feature requests, or questions about any script:
 
 - Check the **Deep Dives** documentation for detailed explanations.  
 - Raise an issue on the tool's GitHub repository.  
-- For tailoring or deployment in your estate, see [Work With Me](../work-with-me/index.md).
-
----
-
-!!! success "Need one of these tools working in your environment?"
-    The tools are free. If you want one adapted, deployed, or rolled out across a live estate, I do that as paid work, on [contract](../work-with-me/index.md) or as a [fixed-scope project](../smb/index.md).
 
 ---
 

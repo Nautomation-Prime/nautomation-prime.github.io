@@ -4,16 +4,7 @@
 
 This website is operated by:
 
-**Christopher Davies** trading as **Nautomation Prime** ("we", "us", "our")
-
-**Geographic Address:**
-
-Christopher Davies T/A Nautomation Prime  
-9 The Sleeve  
-Leek, ST13 8HR  
-Staffordshire  
-England  
-United Kingdom
+**Christopher Davies**, an individual based in Staffordshire, England ("we", "us", "our"). Nautomation Prime is his personal professional portfolio, not a business.
 
 **Email:** [enquiries@nautomationprime.io](mailto:enquiries@nautomationprime.io)
 
@@ -34,7 +25,7 @@ This website does **not**:
 
 ## 2. How Your Data Is Processed
 
-Email communications are processed through our current business email service provider.
+Email communications are processed through our current email service provider.
 
 Where third-party email infrastructure is used, processing is limited to what is necessary to deliver, route, and store email communications securely.
 
@@ -43,7 +34,7 @@ Where third-party email infrastructure is used, processing is limited to what is
 We use the information you provide in email communications _solely_ for:
 
 - Responding to your enquiry  
-- Discussing potential work or collaboration  
+- Discussing a role or collaboration  
 - Following up about questions you have raised  
 
 We do **not** use your data for marketing, sharing with third parties, or any unrelated purpose. The exceptions are the mailing list, which you join separately, and analytics, which runs only if you accept it. Both are described below.

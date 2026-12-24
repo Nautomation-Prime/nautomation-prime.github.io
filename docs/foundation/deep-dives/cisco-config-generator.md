@@ -27,10 +27,10 @@ If your team needs "complete transparency", this guide is built for exactly that
 - **Where** to customise safely
 
 !!! abstract "Free and open source"
-    The **Cisco Config Generator** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like. If you want it tailored, deployed or extended for your estate, I do that as paid work, on contract or as a fixed-scope project.
+    The **Cisco Config Generator** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like.
 
 [Get it on GitHub](https://github.com/Nautomation-Prime/Cisco-Config-Generator){ .md-button .md-button--primary }
-[Work With Me](../../work-with-me/index.md){ .md-button }
+[Professional Profile](../../work-with-me/index.md){ .md-button }
 
 ---
 

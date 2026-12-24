@@ -181,7 +181,7 @@ For each feasible automation, we calculate:
     - Risk level for each (low, medium, high)
     - Required team effort and dependencies
     
-    This roadmap guides the entire PRIME Framework engagement.
+    This roadmap guides every later stage of the PRIME Framework.
 
 ---
 
@@ -299,7 +299,7 @@ Use the roadmap to guide your own internal automation efforts. Our [Tutorials](.
 
 ### Option 3: Assessment Only
 
-Some clients use Pinpoint as a standalone service to understand their automation opportunities before committing to implementation.
+Pinpoint also works on its own, as a way to understand your automation opportunities before committing to implementation.
 
 ---
 
@@ -317,36 +317,11 @@ Before moving to the Re-engineer stage, ensure:
 
 ---
 
-## 💼 Engagement Options
-
-### Pinpoint as Part of Full PRIME Engagement
-
-Included as Stage 1 when you engage for the complete framework. Typically 1 week duration.
-
-### Standalone Pinpoint Assessment
-
-**Fixed Fee:** £3,000 - £5,000 (depending on network size)
-
-**Includes:**
-
-- Discovery workshop
-- Prioritised automation roadmap
-- ROI analysis
-- Executive summary
-- Technical feasibility notes
-
-**Timeline:** 1-2 weeks from kickoff to delivery
-
-**Perfect for:** Organisations exploring automation maturity or building internal business cases
-
----
-
 ## 🎓 Learn More
 
 - **[PRIME Framework Overview](./index.md)** — See how all five stages work together
 - **[Next Stage: Re-engineer](./re-engineer.md)** — Process optimisation before automation
-- **[Consultancy (by enquiry)](../services/index.md)** — Project engagement models and pricing
-- **[Work With Me](../work-with-me/index.md)** — Hire me on contract, or ask about a small project
+- **[Professional Profile](../work-with-me/index.md)** — My experience, skills and CV
 
 ---
 

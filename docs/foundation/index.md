@@ -1,6 +1,6 @@
 ---
 title: Nautomation Prime Foundation
-description: Free and low-cost Cisco and general networking engineering, advice, and Python-based automation for registered UK charities and CICs.
+description: Free Cisco and general networking engineering, advice, and Python-based automation for registered UK charities and CICs.
 tags:
   - Foundation
   - Charity
@@ -9,37 +9,37 @@ tags:
 
 <div class="np-hero" markdown>
 
-<p class="np-eyebrow">Free or low-cost engineering support for UK charities and CICs</p>
+<p class="np-eyebrow">Free, volunteer engineering support for UK charities and CICs</p>
 
 ## The Nautomation Prime Foundation
 
-The Nautomation Prime Foundation is Nautomation Prime's charity arm. It exists to put Christopher Davies' Cisco and general networking engineering skills — advice and improvements on existing infrastructure as well as Python-based automation — to work for registered UK charities and Community Interest Companies who could not otherwise afford them.
+The Nautomation Prime Foundation is how I volunteer. It exists to put Christopher Davies' Cisco and general networking engineering skills — advice and improvements on existing infrastructure as well as Python-based automation — to work for registered UK charities and Community Interest Companies who could not otherwise afford them.
 
 Looking for the free tutorials and guides? They now live in the [Nautomation Prime Academy](../academy/index.md).
 
 <div class="np-action-row" markdown>
 
-[Free & Low-Cost Services for Charities](./charity-services.md){.md-button .md-button--primary}
+[Free Help for Charities](./charity-services.md){.md-button .md-button--primary}
 [Read Our Legal Status](../legal/foundation-status.md){.md-button}
 [Free Learning: the Academy](../academy/index.md){.md-button}
 
 </div>
 
 <ul class="np-signal-list">
-  <li>Free and low-cost delivery for verified UK charities and CICs</li>
+  <li>Free help for verified UK charities and CICs</li>
   <li>Scoped under a clear, capped-liability agreement</li>
-  <li>Paid for from Nautomation Prime's own time, not donations</li>
+  <li>Given in my own time, not funded by donations</li>
 </ul>
 
 </div>
 
-> **Legal status note:** The Nautomation Prime Foundation is **not a registered charity or Community Interest Company**. It is an initiative operated directly by Christopher Davies, with the stated intention of registering it as a charity or CIC as it grows. It does not solicit public donations for itself. Companies House has confirmed that the word "Foundation" does not require its approval when used, as here, in a sole trader's business name; the full position is on the [Foundation Legal Status & Governance](../legal/foundation-status.md) page. Nothing on this site should be read as a claim of registered charitable status.
+> **Legal status note:** The Nautomation Prime Foundation is **not a registered charity or Community Interest Company**. It is an initiative operated directly by Christopher Davies, with the stated intention of registering it as a charity or CIC as it grows. It does not solicit public donations for itself. The full position is on the [Foundation Legal Status & Governance](../legal/foundation-status.md) page. Nothing on this site should be read as a claim of registered charitable status.
 
 ---
 
 ## Why the Foundation exists
 
-Christopher built Nautomation Prime on the belief that automation should never be a black box. The Foundation extends that belief beyond paying clients:
+Christopher built Nautomation Prime on the belief that automation should never be a black box. The Foundation puts that belief to work for organisations that need it most:
 
 <div class="grid cards" markdown>
 
@@ -59,7 +59,7 @@ Christopher built Nautomation Prime on the belief that automation should never b
 
 <div class="grid cards" markdown>
 
--   ### Free & low-cost help for charities
+-   ### Free help for charities
 
     Cisco and general networking engineering, infrastructure advice, and Python-based automation offered directly to registered UK charities and CICs, scoped and delivered under a clear, capped-liability agreement.
 
@@ -77,9 +77,9 @@ Christopher built Nautomation Prime on the belief that automation should never b
 
 ## How the Foundation relates to Nautomation Prime
 
-Nautomation Prime is Christopher Davies' trading name for his Cisco automation engineering and consulting work. The Foundation is not a separate legal entity today; it is the free, community-facing part of that same business, run under the same sole-trader accountability, insurance considerations, and legal obligations described in the site's [Terms of Use](../legal/terms-of-use.md) and [Disclaimer](../legal/disclaimer.md).
+Nautomation Prime is Christopher Davies' professional portfolio, not a business. The Foundation is not a separate legal entity; it is the volunteering side of that portfolio, run by Christopher personally under the terms described in the site's [Terms of Use](../legal/terms-of-use.md) and [Disclaimer](../legal/disclaimer.md).
 
-The Foundation is Nautomation Prime *directly delivering* free or low-cost engineering time. It does not collect or distribute money on behalf of other charities.
+The Foundation is Christopher *directly giving* free engineering time. It does not collect or distribute money on behalf of other charities.
 
 <div class="np-action-row" markdown>
 

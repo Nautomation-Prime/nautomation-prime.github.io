@@ -43,7 +43,7 @@ Always test in a **lab environment** before applying anything to production.
 
 ## 5. No Liability
 
-Christopher Davies trading as Nautomation Prime assumes **no liability whatsoever** for any direct, indirect, incidental, consequential, or punitive damages, losses, outages, data loss, revenue loss, or any other side effects arising from:
+Christopher Davies assumes **no liability whatsoever** for any direct, indirect, incidental, consequential, or punitive damages, losses, outages, data loss, revenue loss, or any other side effects arising from:
 
 - Use or misuse of information on this website  
 - Deployment of scripts, tools, or code from repositories  
@@ -55,4 +55,4 @@ You acknowledge that network automation carries inherent risks and that you are 
 
 ## 6. Nautomation Prime Foundation
 
-Free educational content published under the **Nautomation Prime Foundation** is subject to this same disclaimer in full. The Foundation is not a registered charity or Community Interest Company — see [Foundation Legal Status & Governance](foundation-status.md) for its current legal position. Free and discounted engagements delivered to charities under the [Charity Services](../foundation/charity-services.md) offer carry an additional, specific liability cap set out on that page.
+Free educational content published under the **Nautomation Prime Foundation** is subject to this same disclaimer in full. The Foundation is not a registered charity or Community Interest Company — see [Foundation Legal Status & Governance](foundation-status.md) for its current legal position. Free help given to charities under the [Charity Services](../foundation/charity-services.md) offer carry an additional, specific liability cap set out on that page.
