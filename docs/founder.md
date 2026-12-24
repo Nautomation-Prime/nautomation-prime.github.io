@@ -184,6 +184,8 @@ I'm also quite introverted, which surprises some people in consulting. But intro
 <p>I don't do them to work better. I do them because they're proof, to myself, that a version of my day exists that has nothing to do with output.</p>
 </div>
 
+I write about that side of life in **[The Space Between](./the-space-between/index.md)**, a small collection of personal essays and reflections.
+
 ### Why This Work Matters to Me
 
 Network automation isn't just a career—it's something I genuinely enjoy. It gives my life purpose.

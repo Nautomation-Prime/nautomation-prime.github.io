@@ -308,6 +308,10 @@ nav:
   - About:
       - about/index.md
       - founder.md
+      - The Space Between:
+          - the-space-between/index.md
+          - The Art of Being Here: the-space-between/the-art-of-being-here.md
+          - The Courage to Be: the-space-between/the-courage-to-be.md
       - Legal:
           - legal/brand.md
           - legal/disclaimer.md

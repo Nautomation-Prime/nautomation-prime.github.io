@@ -12,6 +12,7 @@ The following are **proprietary to Christopher Davies, Trading as Nautomation Pr
 - **The PRIME Philosophy** (five core principles: transparency, measurability, ownership, safety, empowerment)
 - **Nautomation Prime branding** (logos, visual design, brand assets)
 - **Consulting methodologies** and proprietary business processes
+- **[The Space Between](../the-space-between/index.md)** (personal essays and reflections)
 
 ### Usage Rights
 
@@ -129,6 +130,7 @@ The specific license is negotiated during the project engagement.
 | PRIME Framework & Methodology | All Rights Reserved | View/read only; no reproduction |
 | PRIME Philosophy | All Rights Reserved | View/read only; no reproduction |
 | Brand Assets & Logos | All Rights Reserved | View only; no use without permission |
+| The Space Between (personal essays) | All Rights Reserved | View/read only; no reproduction |
 | Tutorials & Guides | CC-BY 4.0 | Share, adapt, distribute (with attribution) |
 | Technical Deep Dives | CC-BY 4.0 | Share, adapt, distribute (with attribution) |
 | Teaching Code Examples & Snippets | Apache 2.0 | Use, modify, distribute (with attribution) |

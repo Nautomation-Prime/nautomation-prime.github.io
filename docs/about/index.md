@@ -122,6 +122,10 @@ See the [Script Library](../scripts/index.md) for details, and [Coming Soon](../
 
 I'm available for contract roles, fully remote or hybrid within about an hour of Leek, Staffordshire, and take on small fixed-scope projects by enquiry. See **[Work With Me](../work-with-me/index.md)**.
 
+### 🍵 The Space Between
+
+The personal side of the site. **[The Space Between](../the-space-between/index.md)** is a small collection of essays and reflections on life, mindfulness and belonging, added to whenever I have something worth sharing.
+
 ## Engineering philosophy
 
 Everything I build is guided by the **[PRIME Philosophy](../prime-framework/philosophy.md)**: five principles covering transparency, measurability, ownership, safety, and empowerment.
