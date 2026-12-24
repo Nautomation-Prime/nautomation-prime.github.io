@@ -76,9 +76,9 @@ I cut my teeth in **hands-on network operations** at diverse organisations:
 - **Autonet Insurance** — Network & Collaboration Engineer
 - **Vendor Support & Troubleshooting**
 
-  - Proactive monitoring of enterprise networks across multiple UK dairy sites using SolarWinds Orion, Cisco DNAC and Netbox
-  - Ground-up implementation of Cisco DNAC for network visibility and automation
-  - Designed and executed site-wide wireless upgrades using Ekahau AI Pro
+  - Proactive monitoring of enterprise networks across multiple UK sites
+  - Ground-up implementation of a network management platform for visibility and automation
+  - Designed and executed site-wide wireless upgrades, from survey and design through to validation
   - Managed thousands of network devices across multiple data centers
   - Collaborated with engineers to deploy Python scripts for automatic configuration of switches during network upgrades across UK courts, prisons, and probation offices
   - Delivered NHS integration enabling video conferencing across health systems (Cisco networking, Dell Hyper-V, Pexip VoIP)
@@ -87,6 +87,8 @@ I cut my teeth in **hands-on network operations** at diverse organisations:
   - Designed and deployed multi-site SD-WAN/MPLS hybrid connectivity architecture
   - Managed complex network upgrades across rapid-expansion deployments
   - Root cause analysis across Cisco routing, switching, wireless, voice, and security platforms
+
+The platforms and tools I work with are listed separately on [Work With Me](./work-with-me/index.md).
 
 **What this taught me:**  
 Real networks are ugly. Legacy, hybrid, edge-case-ridden. The solutions that work aren't the "perfect" ones—they're the ones pragmatic enough to handle reality.
