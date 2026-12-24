@@ -118,6 +118,16 @@ The full detail is in my [CV](../assets/cv/Christopher_Davies_CV.pdf).
 
 ## How I work
 
+Five principles guide everything I build. Together they make up my **[PRIME Philosophy](../prime-framework/philosophy.md)**:
+
+- **Transparency over obscurity.** Every system and decision is explained, with no black boxes.
+- **Measurability over assumptions.** I measure before and after, so the value is shown rather than claimed.
+- **Ownership over dependency.** The team owns the result and doesn't need me to keep it running.
+- **Safety over speed.** Checks, validation and rollback come first.
+- **Empowerment over "magic buttons".** People should understand the automation they run.
+
+The **[PRIME Framework](../prime-framework/index.md)** turns those principles into a five-stage method. Day to day, that means:
+
 - **I work inside your change process.** Pre-flight checks, staged rollout, verification and rollback are how I build automation, not optional extras.
 - **I document as I go.** Whatever I build, the team should be able to run, understand and change it without me.
 - **I'm direct about risk.** If something shouldn't be automated yet, or a plan has a gap, I'll say so early.

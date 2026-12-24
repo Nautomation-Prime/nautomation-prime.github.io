@@ -222,14 +222,6 @@ nav:
         - Cisco Compliance Audit: foundation/deep-dives/cisco-compliance-audit.md
         - Cisco Config Generator: foundation/deep-dives/cisco-config-generator.md
         - IOS XE Upgrade Orchestrator: foundation/deep-dives/ios-xe-upgrade-orchestrator.md
-      - PRIME Framework:
-          - prime-framework/index.md
-          - PRIME Philosophy: prime-framework/philosophy.md
-          - Pinpoint: prime-framework/pinpoint.md
-          - Re-engineer: prime-framework/re-engineer.md
-          - Implement: prime-framework/implement.md
-          - Measure: prime-framework/measure.md
-          - Empower: prime-framework/empower.md
   - Govern:
     - academy/govern/index.md
     - Production-Grade Network Automation Principles:
@@ -284,6 +276,15 @@ nav:
       - Agent Review Checklist: foundation/governed-ai-network-operations/agent-review-checklist.md
   - Professional Profile:
     - work-with-me/index.md
+    - How I Work:
+      - PRIME Philosophy: prime-framework/philosophy.md
+      - PRIME Framework:
+        - prime-framework/index.md
+        - Pinpoint: prime-framework/pinpoint.md
+        - Re-engineer: prime-framework/re-engineer.md
+        - Implement: prime-framework/implement.md
+        - Measure: prime-framework/measure.md
+        - Empower: prime-framework/empower.md
     - Contact: contact.md
     - Script Library: scripts/index.md
     - Coming Soon:
