@@ -33,8 +33,8 @@ theme:
     accent: blue
 
 copyright: >
-  © 2026 Christopher Davies T/A Nautomation Prime — Not affiliated with Cisco Systems, Inc.<br>
-  Empowering Network Automation Professionals · Built with Material for MkDocs ·
+  © 2026 Christopher Davies. Nautomation Prime is a personal professional portfolio, not affiliated with Cisco Systems, Inc.<br>
+  Built with Material for MkDocs ·
   <a href="#__consent">Change cookie settings</a>
 
 extra:
@@ -222,14 +222,6 @@ nav:
         - Cisco Compliance Audit: foundation/deep-dives/cisco-compliance-audit.md
         - Cisco Config Generator: foundation/deep-dives/cisco-config-generator.md
         - IOS XE Upgrade Orchestrator: foundation/deep-dives/ios-xe-upgrade-orchestrator.md
-      - PRIME Framework:
-          - prime-framework/index.md
-          - PRIME Philosophy: prime-framework/philosophy.md
-          - Pinpoint: prime-framework/pinpoint.md
-          - Re-engineer: prime-framework/re-engineer.md
-          - Implement: prime-framework/implement.md
-          - Measure: prime-framework/measure.md
-          - Empower: prime-framework/empower.md
   - Govern:
     - academy/govern/index.md
     - Production-Grade Network Automation Principles:
@@ -282,29 +274,26 @@ nav:
       - Designing the Tool Catalogue: foundation/governed-ai-network-operations/tool-catalogue-design.md
       - Tool Contracts and Failure Modes: foundation/governed-ai-network-operations/tool-contracts-and-failure-modes.md
       - Agent Review Checklist: foundation/governed-ai-network-operations/agent-review-checklist.md
-  - Work With Me:
+  - Professional Profile:
     - work-with-me/index.md
+    - How I Work:
+      - PRIME Philosophy: prime-framework/philosophy.md
+      - PRIME Framework:
+        - prime-framework/index.md
+        - Pinpoint: prime-framework/pinpoint.md
+        - Re-engineer: prime-framework/re-engineer.md
+        - Implement: prime-framework/implement.md
+        - Measure: prime-framework/measure.md
+        - Empower: prime-framework/empower.md
     - Contact: contact.md
     - Script Library: scripts/index.md
     - Coming Soon:
       - coming-soon/index.md
       - Cisco IOS XE ZTP: coming-soon/cisco-ios-xe-ztp.md
       - ZTP Automation Platform: coming-soon/ztp-automation-platform.md
-    - Consultancy (By Enquiry):
-      - services/index.md
-      - How a Project Runs: how-we-work.md
-    - Small Fixed-Scope Projects:
-      - smb/index.md
-      - smb/services.md
-      - Project Packages:
-        - Automation Opportunity Assessment: smb/packages/automation-assessment.md
-        - Switch Audit & Compliance Pack: smb/packages/switch-audit-pack.md
-        - IOS-XE Upgrade Automation Pack: smb/packages/ios-xe-upgrade-pack.md
-        - Zero-Touch Provisioning Setup: smb/packages/ztp-setup.md
-        - Custom Script Build: smb/packages/custom-script-build.md
   - Foundation:
     - foundation/index.md
-    - Free & Low-Cost Services for Charities: foundation/charity-services.md
+    - Free Help for Charities: foundation/charity-services.md
   - About:
       - about/index.md
       - founder.md
@@ -324,7 +313,16 @@ plugins:
   - redirects:
       redirect_maps:
         'getting-started.md': 'start-here.md'
-        'smb/packages/automation-as-a-service.md': 'smb/index.md'
+        'services/index.md': 'work-with-me/index.md'
+        'how-we-work.md': 'work-with-me/index.md'
+        'smb/index.md': 'work-with-me/index.md'
+        'smb/services.md': 'work-with-me/index.md'
+        'smb/packages/automation-assessment.md': 'work-with-me/index.md'
+        'smb/packages/switch-audit-pack.md': 'work-with-me/index.md'
+        'smb/packages/ios-xe-upgrade-pack.md': 'work-with-me/index.md'
+        'smb/packages/ztp-setup.md': 'work-with-me/index.md'
+        'smb/packages/custom-script-build.md': 'work-with-me/index.md'
+        'smb/packages/automation-as-a-service.md': 'work-with-me/index.md'
         'charity.md': 'foundation/index.md'
         'deep-dives/access-switch-audit.md': 'foundation/deep-dives/access-switch-audit.md'
         'deep-dives/cdp-audit.md': 'foundation/deep-dives/cdp-audit.md'

@@ -551,34 +551,13 @@ Before deploying to production:
 
 ---
 
-## 💼 Engagement Options
-
-### Implementation as Part of Full PRIME Engagement
-
-Included as Stage 3 when you engage for the complete framework. Typically 2-6 weeks per automation (depending on complexity from Re-engineer phase).
-
-### Standalone Implementation Service
-
-For organisations with designs but need development help:
-
-**Fixed Fee:** £8,000 - £20,000+, quoted against the Re-engineer specification
-
-**Includes:**
-
-- Production-ready Python scripts
-- Comprehensive testing
-- Full documentation
-- Knowledge transfer session
-
----
-
 ## 🎓 Learn More
 
 - **[PRIME Framework Overview](./index.md)** — See how all five stages work together
 - **[Previous Stage: Re-engineer](./re-engineer.md)** — Design blueprints implemented here
 - **[Next Stage: Measure](./measure.md)** — Tracking performance and ROI
 - **[View Tutorials](../foundation/tutorials/index.md)** — Learn implementation techniques
-- **[Work With Me](../work-with-me/index.md)** — Hire me on contract, or ask about a small project
+- **[Professional Profile](../work-with-me/index.md)** — My experience, skills and CV
 
 ---
 

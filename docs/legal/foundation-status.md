@@ -2,11 +2,11 @@
 
 ## Policy Review Status
 
-- **Policy version:** 1.4
-- **Policy owner:** Christopher Davies (Founder, Nautomation Prime)
-- **Last reviewed:** 5 November 2026
+- **Policy version:** 1.5
+- **Policy owner:** Christopher Davies
+- **Last reviewed:** 24 December 2026
 - **Next scheduled review:** March 2027
-- **Current status:** Active — the Foundation is unregistered; registration as a charity or CIC is a stated future intention, not a current fact. Use of the word "Foundation" in the current sole trader business name has been confirmed with Companies House as not requiring approval (see section 4).
+- **Current status:** Active — the Foundation is unregistered; registration as a charity or CIC is a stated future intention, not a current fact.
 
 ---
 
@@ -14,10 +14,9 @@
 
 The "Nautomation Prime Foundation" is a name used for a section of this website. It is **not** a registered charity, not a registered Community Interest Company (CIC), and not a separate legal entity of any kind. It is operated directly by:
 
-**Christopher Davies**, trading as **Nautomation Prime**
-9 The Sleeve, Leek, ST13 8HR, Staffordshire, England, United Kingdom
+**Christopher Davies**, an individual based in Staffordshire, England. Nautomation Prime is his personal professional portfolio, not a business.
 
-Every commitment, free tutorial, and charity engagement made "by the Foundation" is legally a commitment made by Christopher Davies personally as a sole trader. There is no independent trustee board, no separate charitable fund, and no legal separation between "Nautomation Prime" and "Nautomation Prime Foundation".
+Every commitment, free tutorial, and piece of charity help given "by the Foundation" is legally a commitment made by Christopher Davies personally. There is no independent trustee board, no separate charitable fund, and no legal separation between "Nautomation Prime" and "Nautomation Prime Foundation".
 
 ## 2. Why we use the word "Foundation" now, and what it does not mean
 
@@ -32,7 +31,7 @@ Presenting an organisation as a registered charity when it is not one is a serio
 
 ## 3. No public fundraising by the Foundation
 
-The Foundation does not solicit donations from the public for itself, does not operate a donation button, and does not hold funds collected for charitable purposes. All free education and free/low-cost charity engineering work described on the [Foundation](../foundation/index.md) and [Charity Services](../foundation/charity-services.md) pages is paid for out of Christopher Davies' own time and the ordinary revenue of Nautomation Prime — it is not funded by public donations.
+The Foundation does not solicit donations from the public for itself, does not operate a donation button, and does not hold funds collected for charitable purposes. All free education and free charity engineering work described on the [Foundation](../foundation/index.md) and [Charity Services](../foundation/charity-services.md) pages is given in Christopher Davies' own time — it is not funded by public donations.
 
 If the Foundation's scope ever expands to include public fundraising, this page will be updated first, and any fundraising activity will only begin once it complies with the Charities Act 2011, the Charity Commission's fundraising rules, and, where applicable, the Fundraising Regulator's Code of Fundraising Practice.
 
@@ -42,13 +41,9 @@ Christopher Davies intends to formalise the Nautomation Prime Foundation as a re
 
 ### Use of the word "Foundation" — confirmed with Companies House
 
-"Foundation" appears on the list of sensitive words and expressions published by Companies House in Annex A of its *Incorporation and names* guidance. The guidance for that entry states that a company using the word should normally be limited by guarantee, should have a pool of money or a regular source of income to promote its objects, and should include a non-profit distribution clause in its articles of association.
+"Foundation" is on the list of sensitive words and expressions published by Companies House. **Companies House confirmed, by email on 21 September 2026, that the word is sensitive only in an incorporated company name.** The Nautomation Prime Foundation is not incorporated, and Nautomation Prime is not a business.
 
-Because those conditions are written for incorporated bodies, and because section 1194 of the Companies Act 2006 restricts the use of specified words in **business names** as well as company names, Christopher Davies put the question directly to Companies House before beginning to trade, rather than assuming an answer.
-
-**Companies House confirmed, by email on 21 September 2026, that the word "Foundation" is sensitive only in an incorporated company name.** Because it is being used here in a sole trader's business name, no letter of non-objection or other approval from Companies House is required.
-
-That confirmation is specific to the current position — a sole trader's business name. It does not carry over to incorporation. If the Foundation is later established as a company limited by guarantee, a CIC, or any other incorporated body with "Foundation" in its registered name, the sensitive-word requirements in Annex A will apply at that point and approval will be sought then. This page will be updated before any such step is announced.
+If the Foundation is later established as a company limited by guarantee, a CIC, or any other incorporated body with "Foundation" in its registered name, the sensitive-word requirements will apply at that point and approval will be sought then. This page will be updated before any such step is announced.
 
 Two further points remain outside the scope of that confirmation. The Charity Commission operates its own naming rules and can require a change of name where one is misleading, which would become relevant on any application for registered charity status. And clearance from Companies House says nothing about trade marks: it is not confirmation that the name is free of third-party rights. Nothing on this page should be relied on as confirmation that any particular name or structure has been cleared for registration as a charity or CIC.
 
@@ -62,11 +57,11 @@ This was a word-mark search carried out as ordinary due diligence. It is **not**
 
 ## 5. Liability for Foundation activity
 
-Because the Foundation is not a separate legal entity, all liability for Foundation activity sits with Christopher Davies personally, on the same basis as the rest of Nautomation Prime's work:
+Because the Foundation is not a separate legal entity, all liability for Foundation activity sits with Christopher Davies personally, on the same basis as the rest of this site:
 
 - Free educational content (tutorials, deep dives, guides) is provided on an "AS IS" basis with no warranty, exactly as set out in the site [Disclaimer](./disclaimer.md) and [Terms of Use](./terms-of-use.md).
 - Charity engagements delivered under the [Charity Services](../foundation/charity-services.md) offer are subject to the specific liability cap and terms set out on that page, which do not exclude liability for death or personal injury caused by negligence, fraud, or anything else that cannot lawfully be excluded under the Unfair Contract Terms Act 1977. Any cap on liability for negligence is in any event effective only so far as it satisfies the requirement of reasonableness in section 11 of that Act — a cap stated on this site is what is proposed, not a guarantee of what a court would enforce.
-- No professional indemnity or public liability insurance level is represented on this site, and none should be assumed. Charities and individuals should ask about current insurance arrangements before relying on any free or paid engagement for critical infrastructure.
+- No professional indemnity or public liability insurance level is represented on this site, and none should be assumed. Charities and individuals should ask about current insurance arrangements before relying on this help for critical infrastructure.
 
 ## 6. Data protection
 
@@ -87,7 +82,7 @@ For questions about this page or the Foundation's legal status, contact [enquiri
 ### Related Pages
 
 - [Nautomation Prime Foundation](../foundation/index.md)
-- [Free & Low-Cost Services for Charities](../foundation/charity-services.md)
+- [Free Help for Charities](../foundation/charity-services.md)
 - [Disclaimer](./disclaimer.md)
 - [Terms of Use](./terms-of-use.md)
 - [Privacy Policy](./privacy-policy.md)

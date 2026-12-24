@@ -25,10 +25,10 @@ The **Cisco IOS-XE Compliance Audit** tool is a role-aware, policy-driven audit 
 This is one of the most comprehensive projects in the Nautomation Prime ecosystem, and this guide is intentionally thorough so your team can move from "we ran a script" to "we can defend every check and every result."
 
 !!! abstract "Free and open source"
-    The **Cisco IOS-XE Compliance Audit** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like. If you want it tailored, deployed or extended for your estate, I do that as paid work, on contract or as a fixed-scope project.
+    The **Cisco IOS-XE Compliance Audit** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like.
 
 [Get it on GitHub](https://github.com/Nautomation-Prime/Cisco-Compliance-Audit){ .md-button .md-button--primary }
-[Work With Me](../../work-with-me/index.md){ .md-button }
+[Professional Profile](../../work-with-me/index.md){ .md-button }
 
 ---
 

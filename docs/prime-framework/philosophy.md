@@ -19,8 +19,7 @@ The PRIME Philosophy defines how I think about, build, measure, document, and ha
 <div class="np-action-row" markdown>
 
 [See the PRIME Framework](./index.md){.md-button .md-button--primary}
-[How a Project Runs](../how-we-work.md){.md-button}
-[Work With Me](../work-with-me/index.md){.md-button}
+[Professional Profile](../work-with-me/index.md){.md-button}
 
 </div>
 
@@ -121,9 +120,9 @@ Can you walk into an executive meeting and prove the automation delivered value?
 
 **Why It Matters:**
 
-Vendor lock-in is profitable for consultants. Build mysterious code, make yourself indispensable, charge £1,500/day every time something needs changing.
+Vendor lock-in is profitable for the vendor. Build mysterious code, become indispensable, and charge every time something needs changing.
 
-We believe the opposite: **the best consulting engagement is one where you don't need us anymore.**
+We believe the opposite: **the best automation work is the kind where the team no longer needs its author.**
 
 **In Practice:**
 
@@ -267,7 +266,7 @@ The PRIME Philosophy and Framework work for organisations at different technical
 
 **The Philosophy doesn't require Python expertise**—it requires a commitment to transparent processes, measurable outcomes, and continuous improvement.
 
-See [Engagement Tracks](../services/index.md#engagement-tracks-by-technical-capability) for how project work is tailored to a team's skill level.
+The [PRIME Framework FAQ](./index.md) describes three tracks for teams at different skill levels.
 
 ---
 
@@ -277,7 +276,7 @@ Most consultants hide their philosophy. They sell process, not principles.
 
 We're transparent because **you deserve to know how we think**.
 
-If you don't align with these principles—if you want fast code over safe code, if you prefer vendor dependency over team ownership—then we're not the right fit.
+If you don't align with these principles—if you want fast code over safe code, if you prefer vendor dependency over team ownership—then this approach won't suit you.
 
 But if you believe automation should be **transparent, measurable, owned by your team, safe, and empowering**—then the PRIME Framework will make sense immediately.
 
@@ -287,22 +286,21 @@ But if you believe automation should be **transparent, measurable, owned by your
 
 - **Want to see the philosophy in action?** → [PRIME Framework Overview](./index.md)
 - **Understand why these principles matter?** → [Production-Grade Network Automation Principles](../foundation/production-grade-network-automation-principles/index.md)
-- **Ready to apply this approach?** → [Work With Me](../work-with-me/index.md) or [How a Project Runs](../how-we-work.md)
+- **Want the experience behind it?** → [Professional Profile](../work-with-me/index.md)
 - **Explore the first stage?** → [Pinpoint: Identify High-Impact Opportunities](./pinpoint.md)
 
 ---
 
 <div class="np-cta-strip" markdown>
 
-### Want these principles on your team?
+### How I put this into practice
 
-I bring this philosophy to every contract and project: define the problem, the business case, and the safest delivery path before implementation begins.
+I bring this philosophy to every role: define the problem, the business case, and the safest delivery path before implementation begins.
 
 <div class="np-action-row" markdown>
 
-[Work With Me](../work-with-me/index.md){.md-button .md-button--primary}
-[How a Project Runs](../how-we-work.md){.md-button}
-[Small Projects by Enquiry](../smb/index.md){.md-button}
+[Professional Profile](../work-with-me/index.md){.md-button .md-button--primary}
+[Explore the Academy](../academy/index.md){.md-button}
 
 </div>
 

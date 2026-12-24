@@ -34,21 +34,15 @@ An end-to-end production-grade Cisco ZTP solution built in Python for enterprise
 
 ---
 
-## Delivery Model
-
-I build the platform in your environment as a project or as part of a contract, then hand it over with documentation so your team runs it. Optional add-ons are available by request.
-
----
-
 ## Ideal For
 
 - Large-scale rollouts with strict standardisation requirements
 - Teams needing repeatable, auditable provisioning workflows
-- Organisations that want a full ZTP platform built and handed over, not just a script
+- Teams that want a full ZTP platform rather than a single script
 
 ---
 
-## Optional Add-Ons and Roadmap Ideas
+## Roadmap Ideas
 
 ### PyATS validation packs (Day 0 and Day N)
 
@@ -88,7 +82,7 @@ I document exactly what the platform consumes, what it produces, and who owns ea
 
 - **Inputs:** Excel-based device, site, and variable data; approved templates; optional source-of-truth feeds
 - **Outputs:** Day 0 bootstrap configs, Day N configs, validation evidence, and inventory updates
-- **Ownership:** You own device data and templates; I build the workflow and hand it over with operational visibility built in
+- **Ownership:** Your team owns the device data and templates, and the workflow has operational visibility built in
 - **Auditability:** Every push is logged with timestamps, target devices, and validation results
 - **Rollback:** Defined rollback points and recovery steps for failed changes
 

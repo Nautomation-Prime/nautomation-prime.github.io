@@ -377,36 +377,12 @@ Before moving to Implement stage:
 
 ---
 
-## 💼 Engagement Options
-
-### Re-engineer as Part of Full PRIME Engagement
-
-Included as Stage 2 when you engage for the complete framework. Typically 1-2 weeks duration per automation project.
-
-### Standalone Re-engineer Service
-
-Sometimes clients have identified their automations but need design help:
-
-**Fixed Fee:** £4,000 - £7,500 per automation (depending on complexity)
-
-**Includes:**
-
-- Current state workflow analysis
-- Future state process design
-- Technical architecture documents
-- Safety & validation planning
-- Implementation blueprints
-
-**Perfect for:** Internal teams with Python skills but need architecture guidance
-
----
-
 ## 🎓 Learn More
 
 - **[PRIME Framework Overview](./index.md)** — See how all five stages work together
 - **[Previous Stage: Pinpoint](./pinpoint.md)** — How we identified this automation
 - **[Next Stage: Implement](./implement.md)** — Building production-ready code
-- **[Work With Me](../work-with-me/index.md)** — Hire me on contract, or ask about a small project
+- **[Professional Profile](../work-with-me/index.md)** — My experience, skills and CV
 
 ---
 

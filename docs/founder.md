@@ -1,24 +1,22 @@
 ---
-title: Founder
-description: Christopher Davies, founder of Nautomation Prime. Cisco network automation engineer with 10+ years of enterprise experience, available for contract work.
+title: Christopher Davies
+description: Christopher Davies, Cisco network automation engineer with 10+ years of enterprise experience and creator of Nautomation Prime, a professional portfolio.
 tags:
-  - Founder
   - Christopher Davies
   - About
-  - Team
 ---
 
 <div class="np-hero" markdown>
 
-<p class="np-eyebrow">Founder-led Cisco automation, education, and delivery</p>
+<p class="np-eyebrow">Cisco network automation engineer</p>
 
 ## Christopher Davies
 
-I'm the founder of Nautomation Prime and a network engineer focused on transparent, production-grade Cisco automation. After 10+ years in enterprise infrastructure, I built Nautomation Prime to show, in public, how teams can move from brittle scripts and black-box delivery to automation they can understand, trust, and own. I'm currently available for contract roles, fully remote or hybrid.
+I'm a network engineer focused on transparent, production-grade Cisco automation. After 10+ years in enterprise infrastructure, I built Nautomation Prime as my professional portfolio, to show, in public, how teams can move from brittle scripts and black-box delivery to automation they can understand, trust, and own. I'm currently available for contract roles, fully remote or hybrid.
 
 <div class="np-action-row" markdown>
 
-[Work With Me](./work-with-me/index.md){.md-button .md-button--primary}
+[Professional Profile](./work-with-me/index.md){.md-button .md-button--primary}
 [Download My CV (PDF)](./assets/cv/Christopher_Davies_CV.pdf){.md-button}
 [Contact](./contact.md){.md-button}
 [About Nautomation Prime](./about/index.md){.md-button}
@@ -44,7 +42,7 @@ I'm the founder of Nautomation Prime and a network engineer focused on transpare
 
 ## Why I Built Nautomation Prime
 
-My name is **Christopher Davies**, and I've spent the last 10+ years building network infrastructure at scale. This is why I founded Nautomation Prime—and why I'm obsessed with transparency in automation.
+My name is **Christopher Davies**, and I've spent the last 10+ years building network infrastructure at scale. This is why I created Nautomation Prime—and why I'm obsessed with transparency in automation.
 
 ---
 
@@ -71,9 +69,9 @@ I realised: **Delivering scripts isn't enough. Sustainable automation requires a
 
 I cut my teeth in **hands-on network operations** at diverse organisations:
 
-- **Muller UK & Ireland** - Network Operations Senior Analyst
-- **Involve Visual Collaboration** — System Infrastructure Specialist
-- **Autonet Insurance** — Network & Collaboration Engineer
+- **Müller UK & Ireland** — Network Operations Senior Analyst (2020 – November 2026)
+- **Involve Visual Collaboration** — System Infrastructure Specialist (2018 – 2020)
+- **Autonet Insurance** — Network & Collaboration Engineer (2016 – 2018)
 - **Vendor Support & Troubleshooting**
 
   - Proactive monitoring of enterprise networks across multiple UK sites
@@ -88,7 +86,7 @@ I cut my teeth in **hands-on network operations** at diverse organisations:
   - Managed complex network upgrades across rapid-expansion deployments
   - Root cause analysis across Cisco routing, switching, wireless, voice, and security platforms
 
-The platforms and tools I work with are listed separately on [Work With Me](./work-with-me/index.md).
+The platforms and tools I work with are listed separately on [Professional Profile](./work-with-me/index.md).
 
 **What this taught me:**  
 Real networks are ugly. Legacy, hybrid, edge-case-ridden. The solutions that work aren't the "perfect" ones—they're the ones pragmatic enough to handle reality.
@@ -117,13 +115,13 @@ Network automation is a *team sport*. If only one person understands the code, y
 
 ---
 
-## Why Work With Me
+## What I Bring to a Team
 
 <div class="grid cards" markdown>
 
--   ### Direct founder access
+-   ### Ownership from design to handover
 
-    You work with the person responsible for the thinking, design, and delivery, not a sales layer followed by a hand-off chain.
+    I take responsibility for the thinking, the design, and the delivery, and I stay with the work until the team can run it.
 
 -   ### Enterprise reality, not lab-only theory
 
@@ -135,7 +133,7 @@ Network automation is a *team sport*. If only one person understands the code, y
 
 -   ### Education plus delivery
 
-    I teach, build, and hand over, whether on contract or on a project, rather than ship scripts and disappear.
+    I teach, build, and hand over, rather than ship scripts and disappear.
 
 </div>
 
@@ -145,12 +143,12 @@ Network automation is a *team sport*. If only one person understands the code, y
 
 Throughout my career, I've seen automation fail because teams don't understand the code they're running on production networks. That's not just inefficient—it's *dangerous*.
 
-**At Nautomation Prime, transparency is non-negotiable:**
+**In my work, transparency is non-negotiable:**
 
 - **Line-by-line documentation** — Every decision explained, not just every line
 - **Verbose logging** — When something breaks, the logs tell the story
-- **Runbooks & knowledge transfer** — Your team owns the solution when I walk away
-- **Open educational content** — We publish in-depth guides and tutorials so the community benefits
+- **Runbooks & knowledge transfer** — The team owns the solution when I move on
+- **Open educational content** — I publish in-depth guides and tutorials so the community benefits
 
 ---
 
@@ -162,11 +160,11 @@ I'm based in Leek, Staffordshire, where I live with my wife and son. Family is e
 
 ### What Drives Me
 
-If you've taken the 16personalities test, I'm an **INFJ-A** (Advocate). After reading their analysis, it's eerily accurate: I'm driven by purpose, I value authenticity over surface-level interactions, and I genuinely want to help people succeed—not just sell them something.
+If you've taken the 16personalities test, I'm an **INFJ-A** (Advocate). After reading their analysis, it's eerily accurate: I'm driven by purpose, I value authenticity over surface-level interactions, and I genuinely want to help people succeed.
 
 That's probably why I'm obsessed with transparency in automation. I can't stand the idea of someone running a script they don't understand on their production network. It feels wrong. If you're going to trust automation, you should **understand** it.
 
-I'm also quite introverted, which surprises some people in consulting. But introversion doesn't mean I don't care about people—it means I care deeply about meaningful work and genuine connections over small talk and sales pitches.
+I'm also quite introverted, which surprises some people. But introversion doesn't mean I don't care about people—it means I care deeply about meaningful work and genuine connections over small talk.
 
 ### When I'm Not Automating Networks
 
@@ -194,13 +192,13 @@ Network automation isn't just a career—it's something I genuinely enjoy. It gi
 
 I've always believed that if you're going to spend a third of your life working, it should be in something you love. And I love solving problems. I love teaching people. I love seeing teams go from "we can't do this" to "we built that ourselves."
 
-That's why I built Nautomation Prime. It's not about selling scripts—it's about empowering engineers to solve their own problems. If I can help someone feel the same satisfaction I get from automation, then the work has meaning beyond the invoice.
+That's why I built Nautomation Prime. It's about empowering engineers to solve their own problems. If I can help someone feel the same satisfaction I get from automation, then the work has meaning beyond the job itself.
 
 ### Why I Protect Time Away From Screens
 
 I've spent years around network engineers, and I've seen the version of "always on" that isn't heroic—it's just corrosive. The on-call phone that never really switches off. The sense that stopping is somehow letting people down. I don't think most people choose that life. I think most people are handed it, told it's simply how a career works, and never given a reason to question it.
 
-I can't fix that for anyone else. What I can do is refuse to run my own life that way, and build a business around the idea that automation's real job is to hand people hours back, not just to make the same treadmill faster. Gongfu Cha, Shinrin-Yoku, a book, the range on a Saturday morning—these aren't things I do *instead of* working hard. They're how I stay someone worth working with, and a reminder, every time, that the invoice was never the point.
+I can't fix that for anyone else. What I can do is refuse to run my own life that way, and build my work around the idea that automation's real job is to hand people hours back, not just to make the same treadmill faster. Gongfu Cha, Shinrin-Yoku, a book, the range on a Saturday morning—these aren't things I do *instead of* working hard. They're how I stay someone worth working with, and a reminder, every time, that output was never the point.
 
 ---
 
@@ -214,7 +212,7 @@ I'm available for contract roles, fully remote or hybrid within about an hour of
 
 <div class="np-action-row" markdown>
 
-[Work With Me](./work-with-me/index.md){.md-button .md-button--primary}
+[Professional Profile](./work-with-me/index.md){.md-button .md-button--primary}
 [Download My CV (PDF)](./assets/cv/Christopher_Davies_CV.pdf){.md-button}
 [Contact](./contact.md){.md-button}
 

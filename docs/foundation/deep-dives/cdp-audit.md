@@ -25,10 +25,10 @@ A **modular, enterprise-grade** network discovery utility that crawls Cisco netw
 **What's New:** The tool has undergone a **complete architectural restructure** — migrated from a monolithic script to a **modular Python package** with YAML-based configuration, dedicated modules for each concern, and enhanced maintainability for enterprise deployments.
 
 !!! abstract "Free and open source"
-    The **CDP Network Audit** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like. If you want it tailored, deployed or extended for your estate, I do that as paid work, on contract or as a fixed-scope project.
+    The **CDP Network Audit** is a production-grade Nautomation Prime tool, released under the Apache License 2.0. This deep dive shows exactly how it works, and the code is on GitHub for you to use, change and share however you like.
 
 [Get it on GitHub](https://github.com/Nautomation-Prime/Cisco-Discovery-Audit){ .md-button .md-button--primary }
-[Work With Me](../../work-with-me/index.md){ .md-button }
+[Professional Profile](../../work-with-me/index.md){ .md-button }
 
 ---
 
@@ -2657,10 +2657,10 @@ Consistent with the **Nautomation Prime** delivery model, this tool is available
 
 ## 📦 Get This Tool
 
-The CDP Network Audit is free and open source under the Apache License 2.0: the modular source, TextFSM templates and Excel master are all on GitHub. If you'd like it tailored to your topology and deployed with a setup runbook, that's paid work, on contract or as a fixed-scope project.
+The CDP Network Audit is free and open source under the Apache License 2.0: the modular source, TextFSM templates and Excel master are all on GitHub.
 
 [Get it on GitHub](https://github.com/Nautomation-Prime/Cisco-Discovery-Audit){ .md-button .md-button--primary }
-[Work With Me](../../work-with-me/index.md){ .md-button }
+[Professional Profile](../../work-with-me/index.md){ .md-button }
 
 ---
 
@@ -2718,7 +2718,7 @@ excel:
 
 - [📖 Script Library](../../scripts/index.md) — Find the CDP Network Audit tool and other automation scripts
 - [💻 Get it on GitHub](https://github.com/Nautomation-Prime/Cisco-Discovery-Audit) — Free and open source (Apache 2.0)
-- [🤝 Work With Me](../../work-with-me/index.md) — Have it tailored and deployed for your estate
+- [Professional Profile](../../work-with-me/index.md) — My experience, skills and CV
 
 **Learn More:**
 

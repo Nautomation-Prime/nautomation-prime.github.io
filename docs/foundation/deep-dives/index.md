@@ -92,7 +92,7 @@ Read these to understand exactly how each tool works. The tools are free and ope
 ---
 
 !!! tip "Want one of these tools in your environment?"
-    Every tool here is free and open source under the Apache License 2.0. [Get them on GitHub](https://github.com/Nautomation-Prime). If you'd like one tailored, deployed or extended for your estate, see [Work With Me](../../work-with-me/index.md).
+    Every tool here is free and open source under the Apache License 2.0. [Get them on GitHub](https://github.com/Nautomation-Prime).
 
 ---
 

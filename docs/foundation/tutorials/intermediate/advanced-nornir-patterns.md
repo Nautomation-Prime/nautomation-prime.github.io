@@ -1213,15 +1213,13 @@ after = {"devices": 600, "duration": "55s", "throughput": "10.9 dev/sec"}
 
 ---
 
-## 🎯 Connection to PRIME Framework & Consulting Services
+## 🎯 Connection to the PRIME Framework
 
 These advanced patterns are what enable the **Implement** stage of the PRIME Framework to scale:
 
 - **Pragmatic:** Use proven patterns, not experimental approaches
 - **Transparent:** Logging, profiling, and metrics built-in
 - **Reliable:** Error handling, retry logic, and testing ensure production readiness
-
-**This is where consulting engagements live** — organisations pay for someone who knows these patterns and can architect systems correctly from the start.
 
 ---
 
@@ -1302,7 +1300,7 @@ You've mastered advanced Nornir patterns used in enterprise deployments worldwid
    - Implement with confidence using proven patterns
    - Measure results and empower your team
 
-4. **[Work With Me](../../../work-with-me/index.md)** — Hire me on contract for automation at scale
+4. **[Professional Profile](../../../work-with-me/index.md)** — My experience, skills and CV
    - Custom implementations
    - Team training and mentoring
    - Architecture reviews

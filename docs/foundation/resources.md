@@ -171,15 +171,9 @@ Understand the philosophy and methodology behind Nautomation Prime.
     - **Need validation after changes?** → [PyATS Fundamentals](tutorials/intermediate/pyats-fundamentals.md)
     - **Want our core principles?** → [PRIME Philosophy](../prime-framework/philosophy.md)
     - **Want the methodology?** → [PRIME Framework](../prime-framework/index.md)
-    - **Team lacks Python skills?** → [Engagement Tracks](../services/index.md#engagement-tracks-by-technical-capability) explain how project work is tailored to a team's capability
 
 ---
 
-## When learning turns into delivery
-
-If you need these patterns applied across a live Cisco estate, I'm available for [contract work](../work-with-me/index.md) and take on [small fixed-scope projects](../smb/index.md) by enquiry. The [PRIME Framework](../prime-framework/index.md) explains how I approach it.
-
----
 
 <div class="np-reflection" markdown>
 <p class="np-reflection-label">Between the Lines</p>

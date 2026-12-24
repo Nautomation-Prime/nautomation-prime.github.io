@@ -52,7 +52,7 @@ An end-to-end enterprise-grade Cisco ZTP solution built in Python. This platform
 - Day N configuration generation and push
 - Device inventory database built during provisioning
 
-**Delivery Model:** Built in your environment as a project or contract, then handed over
+**Release:** Free and open source, once complete
 
 **Status:** :fontawesome-solid-hammer: Build Phase
 

@@ -1,6 +1,6 @@
 ---
 title: See It Done
-description: The See It Done track of the Nautomation Prime Academy — for anyone deciding whether to hire me. Deep dives into finished tools, the PRIME Framework, and how to work with me.
+description: The See It Done track of the Nautomation Prime Academy — for anyone deciding whether to hire me. Deep dives into finished tools, the PRIME Framework, and my professional profile.
 tags:
   - Academy
   - See It Done
@@ -14,12 +14,12 @@ tags:
 
 ## See it done
 
-**This track is for someone evaluating whether to hire me, on contract or for a project.** Rather than claims, it shows finished work: real tools taken apart line by line, the method I apply to every piece of work, and how to hire me.
+**This track is for someone deciding whether to hire me.** Rather than claims, it shows finished work: real tools taken apart line by line, the method I apply to every piece of work, and my professional profile.
 
 <div class="np-action-row" markdown>
 
 [Browse the deep dives](../../foundation/deep-dives/index.md){.md-button .md-button--primary}
-[Work With Me](../../work-with-me/index.md){.md-button}
+[Professional Profile](../../work-with-me/index.md){.md-button}
 
 </div>
 
@@ -43,17 +43,11 @@ tags:
 
     [PRIME Framework](../../prime-framework/index.md)
 
--   ### Work with me
+-   ### Professional profile
 
-    Contract availability, the roles I take on, where I work, and my CV.
+    My experience, the roles I'm looking for, where I work, and my CV.
 
-    [Work With Me](../../work-with-me/index.md)
-
--   ### Projects by enquiry
-
-    Consultancy for enterprise teams and fixed-scope packages for smaller estates, scheduled around contract commitments.
-
-    [Consultancy](../../services/index.md) · [Small projects](../../smb/index.md) · [How a project runs](../../how-we-work.md)
+    [Professional Profile](../../work-with-me/index.md)
 
 </div>
 
