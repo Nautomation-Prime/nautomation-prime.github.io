@@ -123,6 +123,6 @@ Because if belonging requires us to abandon who we are, perhaps it was never bel
 
 ---
 
-Previous: [The Art of Being Here](./the-art-of-being-here.md) · [All essays in The Space Between](./index.md)
+Previous: [The Art of Being Here](./the-art-of-being-here.md) · Next: [The Freedom We Take for Granted](./the-freedom-we-take-for-granted.md) · [All essays in The Space Between](./index.md)
 
 *© Christopher Davies. All rights reserved.*

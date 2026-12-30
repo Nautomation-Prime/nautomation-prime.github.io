@@ -41,6 +41,12 @@ Sometimes, it's simply about finding our way back to who we already are.
 
     [Read the essay](./the-courage-to-be.md)
 
+-   ### The Freedom We Take for Granted
+
+    On envy, aspiration, and finding freedom within limitations.
+
+    [Read the essay](./the-freedom-we-take-for-granted.md)
+
 </div>
 
 New essays appear here whenever I have something worth sharing.
