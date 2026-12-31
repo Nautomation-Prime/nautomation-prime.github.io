@@ -120,6 +120,7 @@ extra_css:
 
 extra_javascript:
   - assets/javascripts/consent.js
+  - assets/javascripts/lesson-video.js
 
 markdown_extensions:
   - abbr  # Enable abbreviations/glossary

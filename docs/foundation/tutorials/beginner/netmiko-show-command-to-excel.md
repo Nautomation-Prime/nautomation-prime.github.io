@@ -2,6 +2,9 @@
 title: Show Command to Excel
 description: Learn to connect to Cisco devices with Netmiko, execute show commands with TextFSM parsing, and export structured data to Excel using pandas.
 lesson_code: beginner/netmiko-show-command-to-excel
+video_id: s0p5PAZxShQ
+video_cover: show-command-to-excel.jpg
+video_length: 13 minutes
 tags:
   - Beginner
   - Netmiko
@@ -520,9 +523,11 @@ The Excel file will be created in the same directory!
 
 After running the script, open the Excel file. You'll see columns like:
 
-| hostname | version   | uptime             | serial      | model       | ... |
-|----------|-----------|--------------------|-------------|-------------|-----|
-| ROUTER1  | 15.2(4)M3 | 2 weeks, 3 days... | FCZ1234A5BC | CISCO2901   | ... |
+| version   | hostname | uptime             | hardware           | serial            | ... |
+|-----------|----------|--------------------|--------------------|-------------------|-----|
+| 15.2(4)M3 | ROUTER1  | 2 weeks, 3 days... | `['CISCO2901/K9']` | `['FCZ1234A5BC']` | ... |
+
+The hardware and serial values are in square brackets because the template stores them as lists. A stack of switches, for example, has several serial numbers.
 
 The exact columns depend on the TextFSM template for your device type.
 
