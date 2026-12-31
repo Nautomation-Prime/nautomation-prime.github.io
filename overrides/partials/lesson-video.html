@@ -1,0 +1,22 @@
+{#-
+  Video version of a lesson, shown under the page title. A page opts in with
+  front matter:
+
+    video_id: s0p5PAZxShQ            the YouTube video ID
+    video_cover: show-command-to-excel.jpg   cover image in docs/assets/video/
+    video_length: 13 minutes
+
+  Nothing is requested from YouTube until the visitor presses play: the cover
+  is our own image, and assets/javascripts/lesson-video.js swaps in the
+  player on click. Without JavaScript the cover is a plain link to YouTube.
+  Keep the Privacy Policy in step with this.
+-#}
+{%- if page and page.meta and page.meta.video_id %}
+<div class="np-video">
+  <a class="np-video__cover" href="https://www.youtube.com/watch?v={{ page.meta.video_id }}" data-video-id="{{ page.meta.video_id }}" data-video-title="{{ page.title | striptags | e }}" aria-label="Play video: {{ page.title | striptags | e }}">
+    <img src="{{ ('assets/video/' ~ page.meta.video_cover) | url }}" alt="" width="1280" height="720">
+    <span class="np-video__play" aria-hidden="true"></span>
+  </a>
+</div>
+<p class="np-video__note">Prefer to watch? The video covers this whole lesson{% if page.meta.video_length %} in {{ page.meta.video_length }}{% endif %}, with AI-generated narration. Pressing play loads it from YouTube, which may set cookies.</p>
+{%- endif %}
