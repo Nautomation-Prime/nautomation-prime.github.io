@@ -6350,10 +6350,12 @@
 pip install netmiko pandas openpyxl</code></pre>
 <h3 id="required-access">Required Access<a class="headerlink" href="#required-access" title="Anchor link to this section">&para;</a></h3>
 <ul>
-<li>One Cisco device (IOS, IOS-XE, or NX-OS) with:</li>
+<li>One Cisco device (IOS, IOS-XE, or NX-OS) with:<ul>
 <li>SSH enabled</li>
 <li>Reachable IP address</li>
 <li>Valid username and password</li>
+</ul>
+</li>
 </ul>
 <hr />
 <h2 id="the-complete-script">🔧 The Complete Script<a class="headerlink" href="#the-complete-script" title="Anchor link to this section">&para;</a></h2>
@@ -6449,11 +6451,13 @@ if __name__ == "__main__":
 <p><strong>What it does</strong>: Creates a dictionary containing all the information needed to connect to the device.</p>
 <p><strong>Why</strong>: Netmiko's <code>ConnectHandler</code> expects connection parameters in this dictionary format. Let's look at each key:</p>
 <ul>
-<li><strong><code>device_type</code></strong>: Tells Netmiko what type of device it's connecting to. This determines which commands and prompts to expect.</li>
+<li>
+<p><strong><code>device_type</code></strong>: Tells Netmiko what type of device it's connecting to. This determines which commands and prompts to expect.</p>
+<ul>
 <li>Use <code>'cisco_ios'</code> for IOS and IOS-XE devices</li>
 <li>Use <code>'cisco_nxos'</code> for Nexus switches</li>
-<li>
-<p>Use <code>'cisco_xr'</code> for IOS-XR routers</p>
+<li>Use <code>'cisco_xr'</code> for IOS-XR routers</li>
+</ul>
 </li>
 <li>
 <p><strong><code>host</code></strong>: The IP address or hostname of the device. Replace <code>'192.168.1.1'</code> with your device's IP.</p>
@@ -6764,10 +6768,10 @@ excel_file = f"{device['host']}_interfaces.xlsx"</code></pre>
 </li>
 <li>
 <p><a href="../../../deep-dives/"><strong>Deep Dives Section</strong></a> — Review complete production scripts with line-by-line explanations</p>
-</li>
+<ul>
 <li>Start with <a href="../../../deep-dives/cdp-audit/">CDP Network Audit</a> to see threading, error handling, and enterprise patterns</li>
-<li>
-<p>Then explore <a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> for parallel device collection</p>
+<li>Then explore <a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> for parallel device collection</li>
+</ul>
 <p><strong>Ready to Deploy?</strong></p>
 </li>
 <li>
@@ -6830,7 +6834,7 @@ excel_file = f"{device['host']}_interfaces.xlsx"</code></pre>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 31, 2026 10:49:24 UTC">December 31, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="January 1, 2027 20:54:20 UTC">January 1, 2027</span>
   </span>
 
     

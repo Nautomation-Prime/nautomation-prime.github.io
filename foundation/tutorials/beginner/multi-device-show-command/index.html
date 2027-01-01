@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Build on Tutorial">
+        <meta name="description" content="Build on Tutorial #1 to collect show commands from multiple Cisco devices using CSV inventory and export to Excel with per-device error handling.">
       
       
         <meta name="author" content="Christopher Davies">
@@ -78,7 +78,7 @@
   <meta property="og:site_name" content="Nautomation Prime">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Multi-Device Show Commands">
-  <meta property="og:description" content="Build on Tutorial">
+  <meta property="og:description" content="Build on Tutorial #1 to collect show commands from multiple Cisco devices using CSV inventory and export to Excel with per-device error handling.">
   <meta property="og:url" content="https://www.nautomationprime.io/foundation/tutorials/beginner/multi-device-show-command/">
   <meta property="og:image" content="https://www.nautomationprime.io/assets/social/default.jpg">
   <meta property="og:image:width" content="1200">
@@ -86,7 +86,7 @@
   <meta property="og:image:alt" content="Nautomation Prime — Python-driven network automation for Cisco infrastructure">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Multi-Device Show Commands">
-  <meta name="twitter:description" content="Build on Tutorial">
+  <meta name="twitter:description" content="Build on Tutorial #1 to collect show commands from multiple Cisco devices using CSV inventory and export to Excel with per-device error handling.">
   <meta name="twitter:image" content="https://www.nautomationprime.io/assets/social/default.jpg">
   <meta name="twitter:image:alt" content="Nautomation Prime — Python-driven network automation for Cisco infrastructure">
 
@@ -1250,10 +1250,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#some-devices-fail-with-authentication-failed" class="md-nav__link">
+  <a href="#missing-required-column-in-csv" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Some Devices Fail with "Authentication failed"
+        "Missing required column in CSV"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#some-devices-fail-with-authentication-to-device-failed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Some Devices Fail with "Authentication to device failed"
       
     </span>
   </a>
@@ -6242,10 +6253,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#some-devices-fail-with-authentication-failed" class="md-nav__link">
+  <a href="#missing-required-column-in-csv" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Some Devices Fail with "Authentication failed"
+        "Missing required column in CSV"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#some-devices-fail-with-authentication-to-device-failed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Some Devices Fail with "Authentication to device failed"
       
     </span>
   </a>
@@ -6469,6 +6491,13 @@
 
   <h1>Multi-Device Show Command</h1>
 
+<div class="np-video">
+  <a class="np-video__cover" href="https://www.youtube.com/watch?v=vOellzoollo" data-video-id="vOellzoollo" data-video-title="Multi-Device Show Command" aria-label="Play video: Multi-Device Show Command">
+    <img src="../../../../assets/video/multi-device-show-command.jpg" alt="" width="1280" height="720">
+    <span class="np-video__play" aria-hidden="true"></span>
+  </a>
+</div>
+<p class="np-video__note">Prefer to watch? The video covers this whole lesson in 13 minutes, with AI-generated narration. Pressing play loads it from YouTube, which may set cookies.</p>
 <div class="admonition info np-lesson-code">
   <p class="admonition-title">Get the code for this lesson</p>
   <p>Every file this lesson builds is on GitHub. Type it out as you read, because that's where the learning happens. Then use the repo to check your work when something won't run, or to grab the data files and templates so you can focus on the Python.</p>
@@ -6512,10 +6541,12 @@
 pip install netmiko pandas openpyxl</code></pre>
 <h3 id="required-access">Required Access<a class="headerlink" href="#required-access" title="Anchor link to this section">&para;</a></h3>
 <ul>
-<li><strong>Multiple Cisco devices</strong> (2 or more) with:</li>
+<li><strong>Multiple Cisco devices</strong> (2 or more) with:<ul>
 <li>SSH enabled</li>
 <li>Same credentials (or we'll show you how to handle different credentials)</li>
 <li>Reachable from your workstation</li>
+</ul>
+</li>
 </ul>
 <hr />
 <h2 id="evolution-from-tutorial-1">🔄 Evolution from Tutorial #1<a class="headerlink" href="#evolution-from-tutorial-1" title="Anchor link to this section">&para;</a></h2>
@@ -6963,7 +6994,7 @@ for device in devices:
 cisco_ios,10.1.1.1,admin,
 cisco_ios,10.1.1.2,admin,
 cisco_ios,10.1.1.3,admin,</code></pre>
-<p><strong>Important</strong>: Save this file in the <strong>same directory</strong> as your Python script.</p>
+<p><strong>Important</strong>: Save this file in the <strong>same directory</strong> as your Python script. If you create it in Excel, choose <strong>CSV (Comma delimited)</strong>, not <strong>CSV UTF-8</strong>.</p>
 <hr />
 <h3 id="step-2-save-the-script">Step 2: Save the Script<a class="headerlink" href="#step-2-save-the-script" title="Anchor link to this section">&para;</a></h3>
 <p>Save the complete script as <code>multi_device_show_version.py</code></p>
@@ -6990,7 +7021,18 @@ Collecting data from 3 device(s)...
   Connecting to 10.1.1.2...
   ✓ Success: 10.1.1.2 - 1 row(s) collected
   Connecting to 10.1.1.3...
-  ✗ Failed: 10.1.1.3 - Authentication failed
+  ✗ Failed: 10.1.1.3 - Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 10.1.1.3:22
+
+
+Authentication failed.
+
 
 ============================================================
 Exporting to Excel: multi_device_show_version.xlsx
@@ -6999,7 +7041,7 @@ Exporting to Excel: multi_device_show_version.xlsx
 
 ✓ Successfully exported 2 device(s) to multi_device_show_version.xlsx
 ============================================================</code></pre>
-<p>Notice that even though device <code>10.1.1.3</code> failed, the script continued and exported the two successful devices!</p>
+<p>Notice that even though device <code>10.1.1.3</code> failed, the script continued and exported the two successful devices! The lines under the failure are Netmiko's own explanation of what went wrong.</p>
 <hr />
 <h2 id="example-excel-output">📊 Example Excel Output<a class="headerlink" href="#example-excel-output" title="Anchor link to this section">&para;</a></h2>
 <p>Open <code>multi_device_show_version.xlsx</code> and you'll see:</p>
@@ -7068,7 +7110,16 @@ output = connection.send_command('show ip interface brief', use_textfsm=True)</c
 <li>Or use an absolute path: <code>inventory_file = 'C:/path/to/devices.csv'</code></li>
 </ul>
 <hr />
-<h3 id="some-devices-fail-with-authentication-failed">Some Devices Fail with "Authentication failed"<a class="headerlink" href="#some-devices-fail-with-authentication-failed" title="Anchor link to this section">&para;</a></h3>
+<h3 id="missing-required-column-in-csv">"Missing required column in CSV"<a class="headerlink" href="#missing-required-column-in-csv" title="Anchor link to this section">&para;</a></h3>
+<p><strong>Cause</strong>: A column name in the first row doesn't match what the script expects, or the file was saved from Excel as <strong>CSV UTF-8</strong>. That format adds a hidden character before the first column name, so the script reports that <code>device_type</code> is missing even though you can see it.</p>
+<p><strong>Solution</strong>:</p>
+<ul>
+<li>Check the first row is exactly <code>device_type,host,username,secret</code></li>
+<li>In Excel, save the file as <strong>CSV (Comma delimited)</strong> instead</li>
+<li>Or make the script accept both formats: <code>with open(csv_file, 'r', encoding='utf-8-sig') as file:</code></li>
+</ul>
+<hr />
+<h3 id="some-devices-fail-with-authentication-to-device-failed">Some Devices Fail with "Authentication to device failed"<a class="headerlink" href="#some-devices-fail-with-authentication-to-device-failed" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Cause</strong>: Those devices have different credentials.</p>
 <p><strong>Solution</strong>: See "Advanced Variations" below for per-device passwords.</p>
 <hr />
@@ -7085,10 +7136,12 @@ output = connection.send_command('show ip interface brief', use_textfsm=True)</c
 <p><strong>Troubleshooting steps</strong>:</p>
 <ol>
 <li>Verify you can manually SSH to at least one device</li>
-<li>Check the error messages—common issues:</li>
+<li>Check the error messages—common issues:<ul>
 <li>Wrong password</li>
 <li>Wrong device_type in CSV</li>
 <li>Devices unreachable</li>
+</ul>
+</li>
 <li>Test with just one device in the CSV first</li>
 </ol>
 <hr />
@@ -7117,9 +7170,10 @@ for hostname, df in results.items():
 <hr />
 <h3 id="add-timestamp-to-filename">Add Timestamp to Filename<a class="headerlink" href="#add-timestamp-to-filename" title="Anchor link to this section">&para;</a></h3>
 <p>To avoid overwriting previous runs:</p>
-<pre class="highlight"><code class="language-python">from datetime import datetime
+<pre class="highlight"><code class="language-python"># Add with the other imports:
+from datetime import datetime
 
-# Add at the top of main():
+# In main(), replace the line excel_file = 'multi_device_show_version.xlsx' with:
 timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
 excel_file = f'multi_device_show_version_{timestamp}.xlsx'</code></pre>
 <p>This creates files like: <code>multi_device_show_version_20260215_143022.xlsx</code></p>
@@ -7134,61 +7188,65 @@ print(f"Filtered to {len(devices)} IOS device(s)")</code></pre>
 <p>You've now mastered multi-device automation! Ready for the next challenge?</p>
 <p><strong>Continue Learning with These Tutorials:</strong></p>
 <ol>
-<li><strong><a href="../multi-device-config-backup/">Configuration Backup</a></strong> (Complete the Beginner Path)</li>
+<li>
+<p><strong><a href="../multi-device-config-backup/">Configuration Backup</a></strong> (Complete the Beginner Path)</p>
+<ul>
 <li>Save device configurations to disk</li>
 <li>Build timestamped archives for version control</li>
-<li>
-<p>Understand data persistence patterns</p>
+<li>Understand data persistence patterns</li>
+</ul>
 </li>
 <li>
 <p><strong><a href="../../intermediate/nornir-fundamentals/">Nornir Fundamentals</a></strong> (Intermediate)</p>
-</li>
+<ul>
 <li>Learn a powerful framework for scaling automation</li>
 <li>Understand how industries run automation at scale</li>
-<li>
-<p>Multi-threaded device operations (10x speed improvement)</p>
+<li>Multi-threaded device operations (10x speed improvement)</li>
+</ul>
 </li>
 <li>
 <p><strong><a href="../../intermediate/enterprise-config-backup-nornir/">Enterprise Config Backup with Nornir</a></strong> (Intermediate)</p>
-</li>
+<ul>
 <li>See the backup pattern scaled to production</li>
 <li>Integration with structured logging and error handling</li>
-<li>
-<p>Real-world patterns used in enterprise deployments</p>
+<li>Real-world patterns used in enterprise deployments</li>
+</ul>
 <p><strong>Study Production Code:</strong></p>
 </li>
 <li>
 <p><strong><a href="../../../deep-dives/">Deep Dives</a></strong> — Review complete production tools</p>
-</li>
+<ul>
 <li><a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> — Learn parallel device collection and PoE intelligence</li>
-<li>
-<p><a href="../../../deep-dives/cdp-audit/">CDP Network Audit</a> — Study threading, configuration, and jump host support</p>
+<li><a href="../../../deep-dives/cdp-audit/">CDP Network Audit</a> — Study threading, configuration, and jump host support</li>
+</ul>
 <p><strong>Ready to Deploy?</strong></p>
 </li>
 <li>
 <p><strong><a href="../../../../scripts/">Script Library</a></strong> — Deploy pre-built tools based on these patterns</p>
-</li>
+<ul>
 <li>Credential vaulting with HashiCorp Vault</li>
 <li>Event-driven automation and webhooks</li>
 <li>GitOps workflows and CI/CD integration</li>
-<li>
-<p>Container deployment and orchestration</p>
+<li>Container deployment and orchestration</li>
+</ul>
 </li>
 <li>
 <p><strong><a href="../../../deep-dives/">Deep Dives</a></strong> — Study production-grade tools:</p>
-</li>
+<ul>
 <li><a href="../../../deep-dives/cdp-audit/">CDP Network Audit</a> — Multi-threaded topology discovery</li>
-<li>
-<p><a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> — Parallel port health collection</p>
+<li><a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> — Parallel port health collection</li>
+</ul>
 </li>
 <li>
 <p><strong>Enhance This Script</strong> — Practice by adding:</p>
-</li>
+<ul>
 <li>Progress bars (using the <code>tqdm</code> library)</li>
 <li>Logging to file with the <code>logging</code> module</li>
 <li>Retry logic for failed devices</li>
 <li>Different commands for different device types</li>
 <li>Export to CSV in addition to Excel</li>
+</ul>
+</li>
 </ol>
 <hr />
 <h2 id="production-readiness-checklist">💡 Production Readiness Checklist<a class="headerlink" href="#production-readiness-checklist" title="Anchor link to this section">&para;</a></h2>
@@ -7290,7 +7348,7 @@ print(f"Filtered to {len(devices)} IOS device(s)")</code></pre>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 7, 2026 11:58:21 UTC">November 7, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="January 1, 2027 20:54:20 UTC">January 1, 2027</span>
   </span>
 
     

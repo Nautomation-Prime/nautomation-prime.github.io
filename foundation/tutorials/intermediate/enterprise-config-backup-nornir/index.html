@@ -4725,25 +4725,23 @@ result2 = nr.run(compliance_check)   # Device drops ✗ Pipeline aborts</code></
 <p><strong>Root cause:</strong> SQLite only allows one writer at a time.</p>
 <p><strong>Solutions:</strong></p>
 <ol>
-<li><strong>Use connection timeout (simplest fix):</strong></li>
-</ol>
-<p><code>python
-conn = sqlite3.connect("backup.db", timeout=30.0)  # Wait 30 seconds if locked</code></p>
-<ol>
-<li><strong>Use PostgreSQL for multi-process writes (best for scale):</strong></li>
-</ol>
-<p><code>python
-import psycopg2
-conn = psycopg2.connect("dbname=backup user=admin password=secret host=localhost")</code></p>
-<ol>
+<li>
+<p><strong>Use connection timeout (simplest fix):</strong></p>
+<pre class="highlight"><code class="language-python">conn = sqlite3.connect("backup.db", timeout=30.0)  # Wait 30 seconds if locked</code></pre>
+</li>
+<li>
+<p><strong>Use PostgreSQL for multi-process writes (best for scale):</strong></p>
+<pre class="highlight"><code class="language-python">import psycopg2
+conn = psycopg2.connect("dbname=backup user=admin password=secret host=localhost")</code></pre>
+</li>
 <li>
 <p><strong>Single writer approach (middle ground):</strong></p>
-</li>
-<li>
-<p>Main process does backups</p>
-</li>
+<ul>
+<li>Main process does backups</li>
 <li>Separate process writes to database</li>
 <li>Use message queue (Redis) to pass results between</li>
+</ul>
+</li>
 </ol>
 <h3 id="gotcha-3-config-file-size-explosion">Gotcha 3: Config File Size Explosion<a class="headerlink" href="#gotcha-3-config-file-size-explosion" title="Anchor link to this section">¶</a></h3>
 <p><strong>Scenario:</strong> You backup 1,000 devices daily. After 1 year: 365,000 configs × average 50KB = 18GB storage.</p>
@@ -5214,10 +5212,12 @@ sudo journalctl -u nornir-backup.service -f</code></pre>
 <li>Open Task Scheduler</li>
 <li>Create Basic Task → "Enterprise Nornir Backup"</li>
 <li>Trigger: Daily at 2:00 AM</li>
-<li>Action:</li>
+<li>Action:<ul>
 <li>Program: <code>C:\Python\python.exe</code></li>
 <li>Arguments: <code>C:\nornir\backup.py --group ios_devices</code></li>
 <li>Start in: <code>C:\nornir</code></li>
+</ul>
+</li>
 </ol>
 <p><strong>Via PowerShell:</strong></p>
 <pre class="highlight"><code class="language-powershell">$action = New-ScheduledTaskAction -Execute "C:\Python\python.exe" -Argument "C:\nornir\backup.py"
@@ -5698,14 +5698,16 @@ router_la:
 <p>You've built an enterprise-grade automation system! Here's what's next:</p>
 <p><strong>Continue with Advanced Patterns:</strong></p>
 <ol>
-<li><strong><a href="../advanced-nornir-patterns/">Advanced Nornir Patterns</a></strong> (Strongly Recommended)</li>
+<li>
+<p><strong><a href="../advanced-nornir-patterns/">Advanced Nornir Patterns</a></strong> (Strongly Recommended)</p>
+<ul>
 <li>Custom inventory plugins (Netbox integration)</li>
 <li>Middleware for cross-task logic</li>
 <li>Advanced error handling and logging</li>
 <li>Memory optimisation for 10,000+ devices</li>
 <li>Multi-vendor support</li>
-<li>
-<p>Testing and debugging workflows</p>
+<li>Testing and debugging workflows</li>
+</ul>
 </li>
 <li>
 <p><strong><a href="../why-nornir/">Why Nornir?</a></strong> — Understand architectural decisions and alternatives</p>
@@ -5713,17 +5715,17 @@ router_la:
 </li>
 <li>
 <p><strong><a href="../../../deep-dives/">Deep Dives</a></strong> — See how production tools implement similar patterns</p>
-</li>
+<ul>
 <li><a href="../../../deep-dives/cdp-audit/">CDP Network Audit</a> — Enterprise discovery at scale</li>
-<li>
-<p><a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> — Parallel collection and intelligent handling</p>
+<li><a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> — Parallel collection and intelligent handling</li>
+</ul>
 <p><strong>Scale &amp; Deploy:</strong></p>
 </li>
 <li>
 <p><strong><a href="../../../../prime-framework/">PRIME Framework</a></strong> — Structure your automation for sustainable ROI</p>
 </li>
 <li><strong><a href="../../../../work-with-me/">Professional Profile</a></strong> — My experience, skills and CV</li>
-<li><strong><a href="../../../../about/#contact">Contact Us</a></strong> — Let's discuss your automation challenges</li>
+<li><strong><a href="../../../../about/#contact">Contact</a></strong> — Questions or feedback about this tutorial</li>
 </ol>
 <hr/>
 <p><a href="../">← Back to Intermediate Tutorials</a></p>
@@ -5750,7 +5752,7 @@ router_la:
 <span class="md-icon" title="Last update">
 <svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
 </span>
-<span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 24, 2026 09:30:59 UTC">December 24, 2026</span>
+<span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="January 1, 2027 20:54:20 UTC">January 1, 2027</span>
 </span>
 </aside>
 </article>

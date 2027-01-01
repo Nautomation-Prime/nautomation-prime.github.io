@@ -7411,30 +7411,26 @@ backup_config (50 workers):
 <ol>
 <li>
 <p><strong>Throughput plateau</strong> — In example above, 20→50 workers only 1.7x faster (diminishing returns)</p>
-</li>
-<li>
-<p>Optimal: 20 workers</p>
-</li>
-<li>
-<p>More workers = more overhead, less benefit</p>
+<ul>
+<li>Optimal: 20 workers</li>
+<li>More workers = more overhead, less benefit</li>
+</ul>
 </li>
 <li>
 <p><strong>Memory scaling</strong> — Memory increases with worker count</p>
-</li>
-<li>
-<p>5 workers = 287 MB peak</p>
-</li>
+<ul>
+<li>5 workers = 287 MB peak</li>
 <li>50 workers = 398 MB peak</li>
-<li>
-<p>Formula: <code>peak_memory = baseline + (workers × per_worker_overhead)</code></p>
+<li>Formula: <code>peak_memory = baseline + (workers × per_worker_overhead)</code></li>
+</ul>
 </li>
 <li>
 <p><strong>Device latency</strong> — Devices/second tells you network latency</p>
-</li>
-<li>
-<p>4.1 dev/sec with 5 workers = ~244ms per device</p>
-</li>
+<ul>
+<li>4.1 dev/sec with 5 workers = ~244ms per device</li>
 <li>Suggests 244ms SSH+command time (normal for Cisco devices)</li>
+</ul>
+</li>
 </ol>
 <h3 id="finding-your-sweet-spot">Finding Your Sweet Spot<a class="headerlink" href="#finding-your-sweet-spot" title="Anchor link to this section">&para;</a></h3>
 <pre class="highlight"><code class="language-python"># Optimal calculation
@@ -7619,11 +7615,13 @@ after = {"devices": 600, "duration": "55s", "throughput": "10.9 dev/sec"}
 <p>You've mastered advanced Nornir patterns used in enterprise deployments worldwide. Here's your path forward:</p>
 <p><strong>Study Real Production Tools:</strong></p>
 <ol>
-<li><strong><a href="../../../deep-dives/">Deep Dives</a></strong> — Review production automation built with these patterns</li>
+<li>
+<p><strong><a href="../../../deep-dives/">Deep Dives</a></strong> — Review production automation built with these patterns</p>
+<ul>
 <li><a href="../../../deep-dives/cdp-audit/">CDP Network Audit</a> — Threading, configuration, and scalable discovery</li>
 <li><a href="../../../deep-dives/access-switch-audit/">Access Switch Audit</a> — Parallel device collection and intelligent parsing</li>
-<li>
-<p>See how experts implement the patterns you've just learned</p>
+<li>See how experts implement the patterns you've just learned</li>
+</ul>
 </li>
 <li>
 <p><strong><a href="../../../../scripts/">Script Library</a></strong> — Deploy production-ready tools using these patterns</p>
@@ -7631,20 +7629,22 @@ after = {"devices": 600, "duration": "55s", "throughput": "10.9 dev/sec"}
 </li>
 <li>
 <p><strong><a href="../../../../prime-framework/">PRIME Framework</a></strong> — Structure your automation projects for sustainable ROI</p>
-</li>
+<ul>
 <li>Pinpoint opportunities with measurable impact</li>
 <li>Re-engineer workflows for maximum value</li>
 <li>Implement with confidence using proven patterns</li>
-<li>
-<p>Measure results and empower your team</p>
+<li>Measure results and empower your team</li>
+</ul>
 </li>
 <li>
 <p><strong><a href="../../../../work-with-me/">Professional Profile</a></strong> — My experience, skills and CV</p>
-</li>
-<li>Custom implementations</li>
-<li>Team training and mentoring</li>
-<li>Architecture reviews</li>
+<ul>
+<li>Career history and skills at a glance</li>
+<li>The contract roles I'm looking for</li>
+<li>How I work</li>
 <li>Contact: <a href="../../../../about/#contact">email</a></li>
+</ul>
+</li>
 </ol>
 <hr />
 <h2 id="final-thoughts">💡 Final Thoughts<a class="headerlink" href="#final-thoughts" title="Anchor link to this section">&para;</a></h2>
@@ -7708,7 +7708,7 @@ after = {"devices": 600, "duration": "55s", "throughput": "10.9 dev/sec"}
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 24, 2026 09:30:59 UTC">December 24, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="January 1, 2027 20:54:20 UTC">January 1, 2027</span>
   </span>
 
     
