@@ -79,13 +79,13 @@ Learn how to:
 Learn how to:
 
 - Retrieve running configurations from network devices
-- Save configs to timestamped backup files
-- Organize backups by device and create directory structures
+- Save each device's config to its own text file
+- Keep every run in its own timestamped folder
 - Generate a backup manifest (Excel report of what was backed up)
 - Handle backup validation and error recovery
 - Implement file I/O and directory management in Python
 
-**What You'll Build**: An automated configuration backup tool that saves configs to organized directories with metadata tracking.
+**What You'll Build**: An automated configuration backup tool that saves every run to its own dated folder, with a manifest of the results.
 
 **Prerequisites**: Complete Tutorial #2 first.
 

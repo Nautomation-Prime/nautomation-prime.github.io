@@ -1,7 +1,10 @@
 ---
 title: Multi-Device Configuration Backup
-description: "Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with timestamped filenames, organised by device type."
+description: "Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with a dated folder for each run and a manifest of the results."
 lesson_code: beginner/multi-device-config-backup
+video_id: hsMuOsIa7sI
+video_cover: multi-device-config-backup.jpg
+video_length: 13 minutes
 tags:
   - Beginner
   - Netmiko
@@ -20,8 +23,8 @@ In [Tutorial #1](./netmiko-show-command-to-excel.md), you read `show` commands. 
 In this tutorial, we'll **build on your multi-device foundation** and create a production-grade backup system:
 
 1. Collect **running configurations** from multiple devices (not just show commands)
-2. Save each config to a **timestamped backup file**
-3. Organise configs by **device type and hostname**
+2. Save each config to **its own text file**, named after the device
+3. Keep every run in **its own folder**, named with the date and time
 4. Handle errors gracefully **(one failed backup doesn't stop others)**
 5. Provide a **backup inventory** showing what was and wasn't captured
 
@@ -80,8 +83,8 @@ Here's what we're changing:
 | :--- | :--- |
 | Executes show commands | Executes `show run` (running config) |
 | Parses output with TextFSM | No parsing—raw config text |
-| Exports to Excel sheets | Saves to timestamped `.txt` files |
-| One Excel file with data | Organised folder structure with manifest |
+| Exports to Excel sheets | Saves each config to its own `.txt` file |
+| One Excel file with data | One timestamped folder per run, with a manifest |
 | Shows data table | Shows backup file locations and sizes |
 
 Key insight: **Configurations are too large and complex for Excel**. We save them as files and create a manifest for tracking.
@@ -491,6 +494,8 @@ if isinstance(config, str) and len(config) > 0:
 
 **Why**: Unlike TextFSM-parsed data (which is a list), `show running-config` returns a string. We check it's not empty.
 
+This only proves we got *some* text, not that it's a configuration. If the account isn't allowed to read the configuration, the device sends an error message instead, and the script saves that. [Troubleshooting](#backup-files-are-empty-or-very-small) shows a stricter check.
+
 ---
 
 ```python
@@ -502,8 +507,8 @@ config_filename = f"{safe_hostname}_running-config.txt"
 
 **Why**:
 
-- Filenames can't contain certain characters (like dots)
-- Replacing `192.168.1.1` with `192-168-1-1` makes the filename valid
+- A dot usually marks the start of the file type, as in `.txt`
+- Dots are allowed in filenames, but replacing `192.168.1.1` with `192-168-1-1` keeps the address clearly separate from the file type
 - The pattern `hostname_running-config.txt` is clear and self-documenting
 
 ---
@@ -727,15 +732,16 @@ Backing up 3 device(s)...
 
   Connecting to 10.1.1.1 (cisco_ios)...
     Retrieving running configuration...
-  ✓ Success: 10.1.1.1 - 45,234 bytes backed up
+  ✓ Success: 10.1.1.1 - 45234 bytes backed up
   Connecting to 10.1.1.2 (cisco_ios)...
     Retrieving running configuration...
-  ✓ Success: 10.1.1.2 - 38,912 bytes backed up
+  ✓ Success: 10.1.1.2 - 38912 bytes backed up
   Connecting to 10.1.1.10 (cisco_nxos)...
     Retrieving running configuration...
-  ✓ Success: 10.1.1.10 - 62,148 bytes backed up
+  ✓ Success: 10.1.1.10 - 62148 bytes backed up
 
 ======================================================================
+
 ✓ Manifest created: backup_manifest.xlsx
 
 ======================================================================
@@ -768,6 +774,9 @@ backups/
 ```
 
 Each `.txt` file contains the full running configuration from that device!
+
+!!! warning "Keep your backups private"
+    A running configuration can contain password hashes, SNMP community strings and keys. Limit who can open the `backups` folder, and never put it in a public Git repository.
 
 ---
 
@@ -810,12 +819,14 @@ The script currently backs up `show running-config`. You can capture other confi
 ```python
 # Backup startup configuration instead:
 config = connection.send_command('show startup-config')
+config_filename = f"{safe_hostname}_startup-config.txt"
 
-# Backup candidate configuration (some platforms):
-config = connection.send_command('show candidate-config')
+# Or include the default settings that are normally hidden:
+config = connection.send_command('show running-config all')
+config_filename = f"{safe_hostname}_running-config-all.txt"
 ```
 
-Just update the `send_command()` call and modify the filename accordingly.
+Choose one, then change the existing `send_command()` and `config_filename` lines to match. The output of `show running-config all` is much longer, so you may also need [a longer timeout](#pattern-not-detected-on-a-slow-device).
 
 ---
 
@@ -845,7 +856,7 @@ Organizing timestamped backups to enable version tracking and change detection.
 
 ### 6. **Safe Filename Handling**
 
-Converting hostnames with special characters into valid filenames.
+Replacing the dots in an IP address so that each filename is clear and consistent.
 
 ### 7. **Multi-Step Operations**
 
@@ -862,7 +873,7 @@ Combining several operations (connect, command, file write, validation) into a c
 **Solution**:
 
 - Try running from a different directory
-- Use an absolute path: `base_backup_dir = 'C:/Backups'` (Windows) or `/tmp/backups` (Linux)
+- Use an absolute path: `base_backup_dir = 'C:/Backups'` (Windows) or `'/home/yourname/backups'` (Linux)
 - Check file permissions on the current directory
 
 ---
@@ -873,13 +884,57 @@ Combining several operations (connect, command, file write, validation) into a c
 
 - Device user doesn't have privilege level 15 (can't read full config)
 - Device running-config is actually small (possible but unlikely)
-- Command executed but returned no data
+- The file contains an error message from the device, not a configuration
+
+In the last case the script still reports **success**, because it did receive some text:
+
+```text
+  ✓ Success: 10.1.1.2 - 54 bytes backed up
+```
 
 **Solution**:
 
-- Verify your account has `privilege level 15` or equivalent
-- Check manually with SSH: `show running-config | wc -l` to see line count
-- Verify `show running-config` works manually on the device
+- Open the file and read it
+- Verify your account has `privilege level 15` or equivalent, or add the enable password to the `secret` column of `devices.csv`
+- Log in with SSH using the same account, and check that `show running-config` works
+
+To catch this automatically, make the check stricter. Full IOS and NX-OS configurations include a line that starts with `version`, and an error message doesn't:
+
+```python
+# Replace this line in backup_device_config():
+if isinstance(config, str) and len(config) > 0:
+
+# With this one:
+if isinstance(config, str) and '\nversion ' in config:
+```
+
+An error message is now reported as `no-data` and counted as a failed backup.
+
+---
+
+### "Pattern not detected" on a slow device
+
+**Cause**: Netmiko waits 10 seconds for a command to finish. A large configuration, or a busy device, can take longer.
+
+**Solution**: Allow more time for this command:
+
+```python
+config = connection.send_command('show running-config', read_timeout=120)
+```
+
+---
+
+### "charmap" error when saving a file
+
+**Cause**: The full message is `'charmap' codec can't encode character`. The configuration contains a character that Windows can't save in its default text format, often in a banner or an interface description. The device is reported as failed, and an empty file is left in the folder.
+
+**Solution**: Tell Python to use UTF-8 when it opens the file:
+
+```python
+with open(config_filepath, 'w', encoding='utf-8') as f:
+```
+
+If you also use [Backup Only if Config Changed](#backup-only-if-config-changed), add `encoding='utf-8'` to the `open()` call in `config_changed()` too.
 
 ---
 
@@ -960,7 +1015,9 @@ import hashlib
 
 def get_config_hash(config):
     """Calculate SHA256 hash of configuration"""
-    return hashlib.sha256(config.encode()).hexdigest()
+    # Nexus switches add the current time to the output, so leave that line out
+    lines = [line for line in config.splitlines() if not line.startswith('!Time:')]
+    return hashlib.sha256('\n'.join(lines).encode()).hexdigest()
 
 # In backup_device_config():
 config = connection.send_command('show running-config')
@@ -1045,6 +1102,10 @@ def find_latest_backup(hostname, base_dir='backups'):
     backups = glob.glob(pattern)
     return max(backups) if backups else None
 
+def without_time(config):
+    """Leave out the line where Nexus switches show the current time"""
+    return [line for line in config.splitlines() if not line.startswith('!Time:')]
+
 def config_changed(hostname, current_config):
     """Check if config differs from last backup"""
     latest_backup = find_latest_backup(hostname)
@@ -1055,15 +1116,40 @@ def config_changed(hostname, current_config):
     with open(latest_backup, 'r') as f:
         previous_config = f.read()
     
-    return current_config != previous_config
+    return without_time(current_config) != without_time(previous_config)
 
 # In backup_device_config():
 config = connection.send_command('show running-config')
 
 if not config_changed(hostname, config):
     print(f"  ⚠ No changes since last backup. Skipping.")
+    connection.disconnect()
     return (hostname, None, 0, 'no-change')
 ```
+
+`main()` counts every status except `'success'` as a failure, so give unchanged devices their own counter:
+
+```python
+# In main(), next to the other counters:
+unchanged = 0
+
+# In the loop, add the elif:
+if status == 'success':
+    successful_backups += 1
+elif status == 'no-change':
+    unchanged += 1
+else:
+    failed_backups += 1
+
+# In the summary, after the failed count:
+print(f"Unchanged: {unchanged}/{len(devices)}")
+
+# In the list of failed devices:
+if status not in ('success', 'no-change'):
+    print(f"  ✗ {hostname}: {status}")
+```
+
+If you also send the [email report](#email-notification-on-backup-completion), leave `'no-change'` out of its failed devices in the same way.
 
 ---
 
