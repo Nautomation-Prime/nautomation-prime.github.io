@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with timestamped filenames, organised by device type.">
+        <meta name="description" content="Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with a dated folder for each run and a manifest of the results.">
       
       
         <meta name="author" content="Christopher Davies">
@@ -78,7 +78,7 @@
   <meta property="og:site_name" content="Nautomation Prime">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Multi-Device Configuration Backup">
-  <meta property="og:description" content="Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with timestamped filenames, organised by device type.">
+  <meta property="og:description" content="Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with a dated folder for each run and a manifest of the results.">
   <meta property="og:url" content="https://www.nautomationprime.io/foundation/tutorials/beginner/multi-device-config-backup/">
   <meta property="og:image" content="https://www.nautomationprime.io/assets/social/default.jpg">
   <meta property="og:image:width" content="1200">
@@ -86,7 +86,7 @@
   <meta property="og:image:alt" content="Nautomation Prime — Python-driven network automation for Cisco infrastructure">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Multi-Device Configuration Backup">
-  <meta name="twitter:description" content="Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with timestamped filenames, organised by device type.">
+  <meta name="twitter:description" content="Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with a dated folder for each run and a manifest of the results.">
   <meta name="twitter:image" content="https://www.nautomationprime.io/assets/social/default.jpg">
   <meta name="twitter:image:alt" content="Nautomation Prime — Python-driven network automation for Cisco infrastructure">
 
@@ -1237,6 +1237,28 @@
     <span class="md-ellipsis">
       
         Backup files are empty or very small
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pattern-not-detected-on-a-slow-device" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Pattern not detected" on a slow device
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#charmap-error-when-saving-a-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "charmap" error when saving a file
       
     </span>
   </a>
@@ -6308,6 +6330,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#pattern-not-detected-on-a-slow-device" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Pattern not detected" on a slow device
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#charmap-error-when-saving-a-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "charmap" error when saving a file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#authentication-failed-for-some-devices" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -6557,6 +6601,13 @@
 
   <h1>Multi-Device Config Backup</h1>
 
+<div class="np-video">
+  <a class="np-video__cover" href="https://www.youtube.com/watch?v=hsMuOsIa7sI" data-video-id="hsMuOsIa7sI" data-video-title="Multi-Device Config Backup" aria-label="Play video: Multi-Device Config Backup">
+    <img src="../../../../assets/video/multi-device-config-backup.jpg" alt="" width="1280" height="720">
+    <span class="np-video__play" aria-hidden="true"></span>
+  </a>
+</div>
+<p class="np-video__note">Prefer to watch? The video covers this whole lesson in 13 minutes, with AI-generated narration. Pressing play loads it from YouTube, which may set cookies.</p>
 <div class="admonition info np-lesson-code">
   <p class="admonition-title">Get the code for this lesson</p>
   <p>Every file this lesson builds is on GitHub. Type it out as you read, because that's where the learning happens. Then use the repo to check your work when something won't run, or to grab the data files and templates so you can focus on the Python.</p>
@@ -6571,8 +6622,8 @@
 <p>In this tutorial, we'll <strong>build on your multi-device foundation</strong> and create a production-grade backup system:</p>
 <ol>
 <li>Collect <strong>running configurations</strong> from multiple devices (not just show commands)</li>
-<li>Save each config to a <strong>timestamped backup file</strong></li>
-<li>Organise configs by <strong>device type and hostname</strong></li>
+<li>Save each config to <strong>its own text file</strong>, named after the device</li>
+<li>Keep every run in <strong>its own folder</strong>, named with the date and time</li>
 <li>Handle errors gracefully <strong>(one failed backup doesn't stop others)</strong></li>
 <li>Provide a <strong>backup inventory</strong> showing what was and wasn't captured</li>
 </ol>
@@ -6634,11 +6685,11 @@ pip install netmiko pandas openpyxl</code></pre>
 </tr>
 <tr>
 <td style="text-align: left;">Exports to Excel sheets</td>
-<td style="text-align: left;">Saves to timestamped <code>.txt</code> files</td>
+<td style="text-align: left;">Saves each config to its own <code>.txt</code> file</td>
 </tr>
 <tr>
 <td style="text-align: left;">One Excel file with data</td>
-<td style="text-align: left;">Organised folder structure with manifest</td>
+<td style="text-align: left;">One timestamped folder per run, with a manifest</td>
 </tr>
 <tr>
 <td style="text-align: left;">Shows data table</td>
@@ -6982,14 +7033,15 @@ try:
 <pre class="highlight"><code class="language-python">if isinstance(config, str) and len(config) &gt; 0:</code></pre>
 <p><strong>What it does</strong>: Verifies we got configuration data.</p>
 <p><strong>Why</strong>: Unlike TextFSM-parsed data (which is a list), <code>show running-config</code> returns a string. We check it's not empty.</p>
+<p>This only proves we got <em>some</em> text, not that it's a configuration. If the account isn't allowed to read the configuration, the device sends an error message instead, and the script saves that. <a href="#backup-files-are-empty-or-very-small">Troubleshooting</a> shows a stricter check.</p>
 <hr />
 <pre class="highlight"><code class="language-python">safe_hostname = hostname.replace('.', '-')
 config_filename = f"{safe_hostname}_running-config.txt"</code></pre>
 <p><strong>What it does</strong>: Creates a safe filename from the hostname.</p>
 <p><strong>Why</strong>:</p>
 <ul>
-<li>Filenames can't contain certain characters (like dots)</li>
-<li>Replacing <code>192.168.1.1</code> with <code>192-168-1-1</code> makes the filename valid</li>
+<li>A dot usually marks the start of the file type, as in <code>.txt</code></li>
+<li>Dots are allowed in filenames, but replacing <code>192.168.1.1</code> with <code>192-168-1-1</code> keeps the address clearly separate from the file type</li>
 <li>The pattern <code>hostname_running-config.txt</code> is clear and self-documenting</li>
 </ul>
 <hr />
@@ -7134,15 +7186,16 @@ Backing up 3 device(s)...
 
   Connecting to 10.1.1.1 (cisco_ios)...
     Retrieving running configuration...
-  ✓ Success: 10.1.1.1 - 45,234 bytes backed up
+  ✓ Success: 10.1.1.1 - 45234 bytes backed up
   Connecting to 10.1.1.2 (cisco_ios)...
     Retrieving running configuration...
-  ✓ Success: 10.1.1.2 - 38,912 bytes backed up
+  ✓ Success: 10.1.1.2 - 38912 bytes backed up
   Connecting to 10.1.1.10 (cisco_nxos)...
     Retrieving running configuration...
-  ✓ Success: 10.1.1.10 - 62,148 bytes backed up
+  ✓ Success: 10.1.1.10 - 62148 bytes backed up
 
 ======================================================================
+
 ✓ Manifest created: backup_manifest.xlsx
 
 ======================================================================
@@ -7167,6 +7220,10 @@ Backed Up Devices:
     ├── 10-1-1-2_running-config.txt
     └── 10-1-1-10_running-config.txt</code></pre>
 <p>Each <code>.txt</code> file contains the full running configuration from that device!</p>
+<div class="admonition warning">
+<p class="admonition-title">Keep your backups private</p>
+<p>A running configuration can contain password hashes, SNMP community strings and keys. Limit who can open the <code>backups</code> folder, and never put it in a public Git repository.</p>
+</div>
 <hr />
 <h2 id="example-backup-directory-structure">📊 Example Backup Directory Structure<a class="headerlink" href="#example-backup-directory-structure" title="Anchor link to this section">&para;</a></h2>
 <p>After running backups multiple times, you'll have:</p>
@@ -7198,10 +7255,12 @@ Backed Up Devices:
 <p>The script currently backs up <code>show running-config</code>. You can capture other config sources:</p>
 <pre class="highlight"><code class="language-python"># Backup startup configuration instead:
 config = connection.send_command('show startup-config')
+config_filename = f"{safe_hostname}_startup-config.txt"
 
-# Backup candidate configuration (some platforms):
-config = connection.send_command('show candidate-config')</code></pre>
-<p>Just update the <code>send_command()</code> call and modify the filename accordingly.</p>
+# Or include the default settings that are normally hidden:
+config = connection.send_command('show running-config all')
+config_filename = f"{safe_hostname}_running-config-all.txt"</code></pre>
+<p>Choose one, then change the existing <code>send_command()</code> and <code>config_filename</code> lines to match. The output of <code>show running-config all</code> is much longer, so you may also need <a href="#pattern-not-detected-on-a-slow-device">a longer timeout</a>.</p>
 <hr />
 <h2 id="key-concepts-learned">🎓 Key Concepts Learned<a class="headerlink" href="#key-concepts-learned" title="Anchor link to this section">&para;</a></h2>
 <p>Congratulations! You've built a production-grade backup system. You now understand:</p>
@@ -7216,7 +7275,7 @@ config = connection.send_command('show candidate-config')</code></pre>
 <h3 id="5-configuration-versioning">5. <strong>Configuration Versioning</strong><a class="headerlink" href="#5-configuration-versioning" title="Anchor link to this section">&para;</a></h3>
 <p>Organizing timestamped backups to enable version tracking and change detection.</p>
 <h3 id="6-safe-filename-handling">6. <strong>Safe Filename Handling</strong><a class="headerlink" href="#6-safe-filename-handling" title="Anchor link to this section">&para;</a></h3>
-<p>Converting hostnames with special characters into valid filenames.</p>
+<p>Replacing the dots in an IP address so that each filename is clear and consistent.</p>
 <h3 id="7-multi-step-operations">7. <strong>Multi-Step Operations</strong><a class="headerlink" href="#7-multi-step-operations" title="Anchor link to this section">&para;</a></h3>
 <p>Combining several operations (connect, command, file write, validation) into a cohesive workflow.</p>
 <hr />
@@ -7226,7 +7285,7 @@ config = connection.send_command('show candidate-config')</code></pre>
 <p><strong>Solution</strong>:</p>
 <ul>
 <li>Try running from a different directory</li>
-<li>Use an absolute path: <code>base_backup_dir = 'C:/Backups'</code> (Windows) or <code>/tmp/backups</code> (Linux)</li>
+<li>Use an absolute path: <code>base_backup_dir = 'C:/Backups'</code> (Windows) or <code>'/home/yourname/backups'</code> (Linux)</li>
 <li>Check file permissions on the current directory</li>
 </ul>
 <hr />
@@ -7235,14 +7294,34 @@ config = connection.send_command('show candidate-config')</code></pre>
 <ul>
 <li>Device user doesn't have privilege level 15 (can't read full config)</li>
 <li>Device running-config is actually small (possible but unlikely)</li>
-<li>Command executed but returned no data</li>
+<li>The file contains an error message from the device, not a configuration</li>
 </ul>
+<p>In the last case the script still reports <strong>success</strong>, because it did receive some text:</p>
+<pre class="highlight"><code class="language-text">  ✓ Success: 10.1.1.2 - 54 bytes backed up</code></pre>
 <p><strong>Solution</strong>:</p>
 <ul>
-<li>Verify your account has <code>privilege level 15</code> or equivalent</li>
-<li>Check manually with SSH: <code>show running-config | wc -l</code> to see line count</li>
-<li>Verify <code>show running-config</code> works manually on the device</li>
+<li>Open the file and read it</li>
+<li>Verify your account has <code>privilege level 15</code> or equivalent, or add the enable password to the <code>secret</code> column of <code>devices.csv</code></li>
+<li>Log in with SSH using the same account, and check that <code>show running-config</code> works</li>
 </ul>
+<p>To catch this automatically, make the check stricter. Full IOS and NX-OS configurations include a line that starts with <code>version</code>, and an error message doesn't:</p>
+<pre class="highlight"><code class="language-python"># Replace this line in backup_device_config():
+if isinstance(config, str) and len(config) &gt; 0:
+
+# With this one:
+if isinstance(config, str) and '\nversion ' in config:</code></pre>
+<p>An error message is now reported as <code>no-data</code> and counted as a failed backup.</p>
+<hr />
+<h3 id="pattern-not-detected-on-a-slow-device">"Pattern not detected" on a slow device<a class="headerlink" href="#pattern-not-detected-on-a-slow-device" title="Anchor link to this section">&para;</a></h3>
+<p><strong>Cause</strong>: Netmiko waits 10 seconds for a command to finish. A large configuration, or a busy device, can take longer.</p>
+<p><strong>Solution</strong>: Allow more time for this command:</p>
+<pre class="highlight"><code class="language-python">config = connection.send_command('show running-config', read_timeout=120)</code></pre>
+<hr />
+<h3 id="charmap-error-when-saving-a-file">"charmap" error when saving a file<a class="headerlink" href="#charmap-error-when-saving-a-file" title="Anchor link to this section">&para;</a></h3>
+<p><strong>Cause</strong>: The full message is <code>'charmap' codec can't encode character</code>. The configuration contains a character that Windows can't save in its default text format, often in a banner or an interface description. The device is reported as failed, and an empty file is left in the folder.</p>
+<p><strong>Solution</strong>: Tell Python to use UTF-8 when it opens the file:</p>
+<pre class="highlight"><code class="language-python">with open(config_filepath, 'w', encoding='utf-8') as f:</code></pre>
+<p>If you also use <a href="#backup-only-if-config-changed">Backup Only if Config Changed</a>, add <code>encoding='utf-8'</code> to the <code>open()</code> call in <code>config_changed()</code> too.</p>
 <hr />
 <h3 id="authentication-failed-for-some-devices">"Authentication failed" for some devices<a class="headerlink" href="#authentication-failed-for-some-devices" title="Anchor link to this section">&para;</a></h3>
 <p><strong>Cause</strong>: Those devices have different credentials.</p>
@@ -7293,7 +7372,9 @@ cisco_ios,10.1.1.2,admin,password2,</code></pre>
 
 def get_config_hash(config):
     """Calculate SHA256 hash of configuration"""
-    return hashlib.sha256(config.encode()).hexdigest()
+    # Nexus switches add the current time to the output, so leave that line out
+    lines = [line for line in config.splitlines() if not line.startswith('!Time:')]
+    return hashlib.sha256('\n'.join(lines).encode()).hexdigest()
 
 # In backup_device_config():
 config = connection.send_command('show running-config')
@@ -7355,6 +7436,10 @@ def find_latest_backup(hostname, base_dir='backups'):
     backups = glob.glob(pattern)
     return max(backups) if backups else None
 
+def without_time(config):
+    """Leave out the line where Nexus switches show the current time"""
+    return [line for line in config.splitlines() if not line.startswith('!Time:')]
+
 def config_changed(hostname, current_config):
     """Check if config differs from last backup"""
     latest_backup = find_latest_backup(hostname)
@@ -7365,14 +7450,34 @@ def config_changed(hostname, current_config):
     with open(latest_backup, 'r') as f:
         previous_config = f.read()
 
-    return current_config != previous_config
+    return without_time(current_config) != without_time(previous_config)
 
 # In backup_device_config():
 config = connection.send_command('show running-config')
 
 if not config_changed(hostname, config):
     print(f"  ⚠ No changes since last backup. Skipping.")
+    connection.disconnect()
     return (hostname, None, 0, 'no-change')</code></pre>
+<p><code>main()</code> counts every status except <code>'success'</code> as a failure, so give unchanged devices their own counter:</p>
+<pre class="highlight"><code class="language-python"># In main(), next to the other counters:
+unchanged = 0
+
+# In the loop, add the elif:
+if status == 'success':
+    successful_backups += 1
+elif status == 'no-change':
+    unchanged += 1
+else:
+    failed_backups += 1
+
+# In the summary, after the failed count:
+print(f"Unchanged: {unchanged}/{len(devices)}")
+
+# In the list of failed devices:
+if status not in ('success', 'no-change'):
+    print(f"  ✗ {hostname}: {status}")</code></pre>
+<p>If you also send the <a href="#email-notification-on-backup-completion">email report</a>, leave <code>'no-change'</code> out of its failed devices in the same way.</p>
 <hr />
 <h3 id="email-notification-on-backup-completion">Email Notification on Backup Completion<a class="headerlink" href="#email-notification-on-backup-completion" title="Anchor link to this section">&para;</a></h3>
 <p>Send status report via email:</p>
@@ -7607,7 +7712,7 @@ cleanup_old_backups(base_backup_dir, days_to_keep=30)</code></pre>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="January 1, 2027 20:54:20 UTC">January 1, 2027</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="January 1, 2027 21:34:41 UTC">January 1, 2027</span>
   </span>
 
     
