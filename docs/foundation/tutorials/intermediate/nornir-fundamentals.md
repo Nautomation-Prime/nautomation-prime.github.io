@@ -62,10 +62,10 @@ pip install nornir nornir-netmiko nornir-utils netmiko pandas pyyaml
 ### Required Access
 
 - **5+ Cisco devices** with:
-  - SSH enabled
-  - Same credentials
-  - Accessible from your workstation
-  - Privilege level 15 (for `show running-config`)
+    - SSH enabled
+    - Same credentials
+    - Accessible from your workstation
+    - Privilege level 15 (for `show running-config`)
 
 ---
 
@@ -1567,16 +1567,16 @@ You've mastered Nornir fundamentals! Here's your path forward:
 **Continue with Intermediate Tutorials:**
 
 1. **[Enterprise Config Backup with Nornir](./enterprise-config-backup-nornir.md)** (Recommended Next)
-   - See this same pattern at production scale
-   - Database storage for backup metadata
-   - Change detection between backups
-   - Compliance checking
+    - See this same pattern at production scale
+    - Database storage for backup metadata
+    - Change detection between backups
+    - Compliance checking
 
 2. **[Advanced Nornir Patterns](./advanced-nornir-patterns.md)**
-   - Custom inventory sources
-   - Advanced filtering and task chaining
-   - Integration with external systems
-   - Performance optimisation techniques
+    - Custom inventory sources
+    - Advanced filtering and task chaining
+    - Integration with external systems
+    - Performance optimisation techniques
 
     **Learn More About Network Automation Frameworks:**
 
@@ -1585,8 +1585,8 @@ You've mastered Nornir fundamentals! Here's your path forward:
     **Study Production Code:**
 
 4. **[Deep Dives](../../deep-dives/index.md)** — See how production tools apply these patterns
-   - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel device collection at scale
-   - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Multi-threaded network discovery
+    - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel device collection at scale
+    - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Multi-threaded network discovery
 
     **Ready to Deploy?**
 

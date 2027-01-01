@@ -1100,19 +1100,19 @@ backup_config (50 workers):
 
 1. **Throughput plateau** — In example above, 20→50 workers only 1.7x faster (diminishing returns)
 
-   - Optimal: 20 workers
-   - More workers = more overhead, less benefit
+    - Optimal: 20 workers
+    - More workers = more overhead, less benefit
 
 2. **Memory scaling** — Memory increases with worker count
 
-   - 5 workers = 287 MB peak
-   - 50 workers = 398 MB peak
-   - Formula: `peak_memory = baseline + (workers × per_worker_overhead)`
+    - 5 workers = 287 MB peak
+    - 50 workers = 398 MB peak
+    - Formula: `peak_memory = baseline + (workers × per_worker_overhead)`
 
 3. **Device latency** — Devices/second tells you network latency
 
-   - 4.1 dev/sec with 5 workers = ~244ms per device
-   - Suggests 244ms SSH+command time (normal for Cisco devices)
+    - 4.1 dev/sec with 5 workers = ~244ms per device
+    - Suggests 244ms SSH+command time (normal for Cisco devices)
 
 ### Finding Your Sweet Spot
 
@@ -1286,25 +1286,25 @@ You've mastered advanced Nornir patterns used in enterprise deployments worldwid
 **Study Real Production Tools:**
 
 1. **[Deep Dives](../../deep-dives/index.md)** — Review production automation built with these patterns
-   - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Threading, configuration, and scalable discovery
-   - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel device collection and intelligent parsing
-   - See how experts implement the patterns you've just learned
+    - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Threading, configuration, and scalable discovery
+    - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel device collection and intelligent parsing
+    - See how experts implement the patterns you've just learned
 
 2. **[Script Library](../../../scripts/index.md)** — Deploy production-ready tools using these patterns
 
     **Build and Scale:**
 
 3. **[PRIME Framework](../../../prime-framework/index.md)** — Structure your automation projects for sustainable ROI
-   - Pinpoint opportunities with measurable impact
-   - Re-engineer workflows for maximum value
-   - Implement with confidence using proven patterns
-   - Measure results and empower your team
+    - Pinpoint opportunities with measurable impact
+    - Re-engineer workflows for maximum value
+    - Implement with confidence using proven patterns
+    - Measure results and empower your team
 
 4. **[Professional Profile](../../../work-with-me/index.md)** — My experience, skills and CV
-   - Custom implementations
-   - Team training and mentoring
-   - Architecture reviews
-   - Contact: [email](../../../about/index.md#contact)
+    - Career history and skills at a glance
+    - The contract roles I'm looking for
+    - How I work
+    - Contact: [email](../../../about/index.md#contact)
 
 ---
 

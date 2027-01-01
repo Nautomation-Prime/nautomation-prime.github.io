@@ -505,14 +505,14 @@ We'll build this structure in Tutorial #2.
 ## 💡 How to Use These Tutorials
 
 1. **Start with Tutorial Series A: Data Modelling Trilogy** — YAML, JSON, and Jinja2 form the foundation
-   - **A1: YAML** → Device inventories and configuration files
-   - **A2: JSON** → API interactions and structured logging
-   - **A3: Jinja2** → Template-driven configuration generation
+    - **A1: YAML** → Device inventories and configuration files
+    - **A2: JSON** → API interactions and structured logging
+    - **A3: Jinja2** → Template-driven configuration generation
 2. **Continue with Tutorial B0: Decorators** — Python patterns used throughout automation
 3. **Choose your framework path:**
-   - **PyATS focused?** Continue to Tutorial #1 (PyATS Fundamentals)
-   - **Nornir focused?** Skip to Tutorial #4 (Why Nornir?)
-   - **Want it all?** Follow tutorials in order (A1-A3 → B0 → 1-7)
+    - **PyATS focused?** Continue to Tutorial #1 (PyATS Fundamentals)
+    - **Nornir focused?** Skip to Tutorial #4 (Why Nornir?)
+    - **Want it all?** Follow tutorials in order (A1-A3 → B0 → 1-7)
 4. **Read the "Why" sections first** — Understand the problem before the solution
 5. **Review complete working code** — Copy and run each script in your lab
 6. **Study the line-by-line breakdown** — Learn exactly what each line does

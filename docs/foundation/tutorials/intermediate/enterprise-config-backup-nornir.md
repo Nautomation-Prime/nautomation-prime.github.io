@@ -1220,22 +1220,22 @@ def compliance_check(task: Task, config: str) -> Result:
 
 1. **Use connection timeout (simplest fix):**
 
-   ```python
-conn = sqlite3.connect("backup.db", timeout=30.0)  # Wait 30 seconds if locked
-   ```
+    ```python
+    conn = sqlite3.connect("backup.db", timeout=30.0)  # Wait 30 seconds if locked
+    ```
 
 2. **Use PostgreSQL for multi-process writes (best for scale):**
 
-   ```python
-import psycopg2
-conn = psycopg2.connect("dbname=backup user=admin password=secret host=localhost")
-   ```
+    ```python
+    import psycopg2
+    conn = psycopg2.connect("dbname=backup user=admin password=secret host=localhost")
+    ```
 
 3. **Single writer approach (middle ground):**
 
-   - Main process does backups
-   - Separate process writes to database
-   - Use message queue (Redis) to pass results between
+    - Main process does backups
+    - Separate process writes to database
+    - Use message queue (Redis) to pass results between
 
 ### Gotcha 3: Config File Size Explosion
 
@@ -1856,9 +1856,9 @@ Best for: Windows networks
 2. Create Basic Task → "Enterprise Nornir Backup"
 3. Trigger: Daily at 2:00 AM
 4. Action:
-   - Program: `C:\Python\python.exe`
-   - Arguments: `C:\nornir\backup.py --group ios_devices`
-   - Start in: `C:\nornir`
+    - Program: `C:\Python\python.exe`
+    - Arguments: `C:\nornir\backup.py --group ios_devices`
+    - Start in: `C:\nornir`
 
 **Via PowerShell:**
 
@@ -2493,26 +2493,26 @@ You've built an enterprise-grade automation system! Here's what's next:
 **Continue with Advanced Patterns:**
 
 1. **[Advanced Nornir Patterns](./advanced-nornir-patterns.md)** (Strongly Recommended)
-   - Custom inventory plugins (Netbox integration)
-   - Middleware for cross-task logic
-   - Advanced error handling and logging
-   - Memory optimisation for 10,000+ devices
-   - Multi-vendor support
-   - Testing and debugging workflows
+    - Custom inventory plugins (Netbox integration)
+    - Middleware for cross-task logic
+    - Advanced error handling and logging
+    - Memory optimisation for 10,000+ devices
+    - Multi-vendor support
+    - Testing and debugging workflows
 
 2. **[Why Nornir?](./why-nornir.md)** — Understand architectural decisions and alternatives
 
     **Study Production Code:**
 
 3. **[Deep Dives](../../deep-dives/index.md)** — See how production tools implement similar patterns
-   - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Enterprise discovery at scale
-   - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel collection and intelligent handling
+    - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Enterprise discovery at scale
+    - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel collection and intelligent handling
 
     **Scale & Deploy:**
 
 4. **[PRIME Framework](../../../prime-framework/index.md)** — Structure your automation for sustainable ROI
 5. **[Professional Profile](../../../work-with-me/index.md)** — My experience, skills and CV
-6. **[Contact Us](../../../about/index.md#contact)** — Let's discuss your automation challenges
+6. **[Contact](../../../about/index.md#contact)** — Questions or feedback about this tutorial
 
 ---
 

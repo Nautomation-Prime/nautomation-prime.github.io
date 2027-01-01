@@ -1,6 +1,6 @@
 ---
 title: Multi-Device Configuration Backup
-description: Build on Tutorial #2 to automatically backup running configurations from multiple Cisco devices with timestamped filenames, organised by device type.
+description: "Build on Tutorial #2 to automatically back up running configurations from multiple Cisco devices with timestamped filenames, organised by device type."
 lesson_code: beginner/multi-device-config-backup
 tags:
   - Beginner
@@ -65,10 +65,10 @@ Note: We use `pandas` and `openpyxl` only for the backup manifest. Configuration
 ### Required Access
 
 - **Multiple Cisco devices** (2 or more) with:
-  - SSH enabled
-  - Same credentials (or per-device credentials)
-  - Reachable from your workstation
-  - Accessible user with privilege level 15 or equivalent (needed to read running config)
+    - SSH enabled
+    - Same credentials (or per-device credentials)
+    - Reachable from your workstation
+    - Accessible user with privilege level 15 or equivalent (needed to read running config)
 
 ---
 
@@ -1157,42 +1157,42 @@ You've now built a complete backup system! Ready for the next challenge?
 **Continue Learning with These Tutorials:**
 
 1. **Complete the Learning Path:**
-   - You've completed the Beginner tutorials! You now understand Netmiko, multi-device connections, and data management.
+    - You've completed the Beginner tutorials! You now understand Netmiko, multi-device connections, and data management.
 
 2. **[Nornir Fundamentals](../intermediate/nornir-fundamentals.md)** (Intermediate)
-   - Learn a powerful framework used in enterprise automation
-   - Understand how to scale to thousands of devices
-   - Master structured task execution
+    - Learn a powerful framework used in enterprise automation
+    - Understand how to scale to thousands of devices
+    - Master structured task execution
 
 3. **[Enterprise Config Backup with Nornir](../intermediate/enterprise-config-backup-nornir.md)** (Intermediate)
-   - See this same backup pattern scaled to production
-   - Backup comparison and diff reporting
-   - Configuration drift detection and automated remediation
-   - Encrypted backup storage and database-backed versioning
+    - See this same backup pattern scaled to production
+    - Backup comparison and diff reporting
+    - Configuration drift detection and automated remediation
+    - Encrypted backup storage and database-backed versioning
 
 4. **[Advanced Nornir Patterns](../intermediate/advanced-nornir-patterns.md)** (Intermediate)
-   - Advanced filtering and task chaining
-   - Custom inventory sources
-   - Integration with external systems
+    - Advanced filtering and task chaining
+    - Custom inventory sources
+    - Integration with external systems
 
     **Study Production Code:**
 
 5. **[Deep Dives](../../deep-dives/index.md)** — Review how production tools handle similar challenges
-   - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Threading, security, and credential management
-   - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel device collection and intelligent parsing
+    - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Threading, security, and credential management
+    - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel device collection and intelligent parsing
 
     **Ready to Deploy?**
 
 6. **[Script Library](../../../scripts/index.md)** — Deploy pre-built tools
-   - Access Switch Audit for port configurations
+    - Access Switch Audit for port configurations
 
 7. **Enhance This Script** — Practice by adding:
-   - Configuration comparison between backup runs
-   - Backup compression (ZIP files for storage efficiency)
-   - Progress bars using `tqdm`
-   - Logging to file with the `logging` module
-   - Database storage of backup metadata
-   - Web interface to browse backups
+    - Configuration comparison between backup runs
+    - Backup compression (ZIP files for storage efficiency)
+    - Progress bars using `tqdm`
+    - Logging to file with the `logging` module
+    - Database storage of backup metadata
+    - Web interface to browse backups
 
 ---
 

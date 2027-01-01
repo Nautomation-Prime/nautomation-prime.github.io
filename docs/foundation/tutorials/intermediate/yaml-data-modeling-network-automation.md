@@ -1419,22 +1419,22 @@ with open('devices.yaml') as f:
 You've mastered YAML! Continue your data modelling journey:
 
 1. **[JSON Data Handling for Network Automation](./json-data-handling-network-automation.md)** (Recommended Next)
-   - Learn JSON for API interactions
-   - REST API responses and structured logging
-   - When to use JSON vs YAML
+    - Learn JSON for API interactions
+    - REST API responses and structured logging
+    - When to use JSON vs YAML
 
 2. **[Pydantic Data Validation](./pydantic-data-validation-network-automation.md)**
-   - Replace hand-written checks with declarative models
-   - Prove your inventory is correct before you use it
+    - Replace hand-written checks with declarative models
+    - Prove your inventory is correct before you use it
 
 3. **[Jinja2 Configuration Templates](./jinja2-configuration-templates.md)**
-   - Combine YAML data with Jinja2 templates
-   - Generate device configurations dynamically
-   - Template-driven automation patterns
+    - Combine YAML data with Jinja2 templates
+    - Generate device configurations dynamically
+    - Template-driven automation patterns
 
 4. **[Nornir Fundamentals](./nornir-fundamentals.md)**
-   - Apply YAML inventory in real Nornir automation
-   - Parallel execution at scale
+    - Apply YAML inventory in real Nornir automation
+    - Parallel execution at scale
 
 ---
 

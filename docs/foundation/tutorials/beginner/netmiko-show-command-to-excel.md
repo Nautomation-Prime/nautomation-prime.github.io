@@ -60,9 +60,9 @@ pip install netmiko pandas openpyxl
 ### Required Access
 
 - One Cisco device (IOS, IOS-XE, or NX-OS) with:
-  - SSH enabled
-  - Reachable IP address
-  - Valid username and password
+    - SSH enabled
+    - Reachable IP address
+    - Valid username and password
 
 ---
 
@@ -192,9 +192,9 @@ device = {
 **Why**: Netmiko's `ConnectHandler` expects connection parameters in this dictionary format. Let's look at each key:
 
 - **`device_type`**: Tells Netmiko what type of device it's connecting to. This determines which commands and prompts to expect.
-  - Use `'cisco_ios'` for IOS and IOS-XE devices
-  - Use `'cisco_nxos'` for Nexus switches
-  - Use `'cisco_xr'` for IOS-XR routers
+    - Use `'cisco_ios'` for IOS and IOS-XE devices
+    - Use `'cisco_nxos'` for Nexus switches
+    - Use `'cisco_xr'` for IOS-XR routers
   
 - **`host`**: The IP address or hostname of the device. Replace `'192.168.1.1'` with your device's IP.
 
@@ -661,8 +661,8 @@ Ready to build on this foundation? Here's your learning path:
     **Study Production Code:**
 
 5. [**Deep Dives Section**](../../deep-dives/index.md) — Review complete production scripts with line-by-line explanations
-   - Start with [CDP Network Audit](../../deep-dives/cdp-audit.md) to see threading, error handling, and enterprise patterns
-   - Then explore [Access Switch Audit](../../deep-dives/access-switch-audit.md) for parallel device collection
+    - Start with [CDP Network Audit](../../deep-dives/cdp-audit.md) to see threading, error handling, and enterprise patterns
+    - Then explore [Access Switch Audit](../../deep-dives/access-switch-audit.md) for parallel device collection
 
     **Ready to Deploy?**
 
