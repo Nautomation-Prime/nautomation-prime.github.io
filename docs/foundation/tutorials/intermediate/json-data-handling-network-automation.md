@@ -1504,22 +1504,22 @@ if __name__ == "__main__":
 You've mastered JSON! Continue your data modelling journey:
 
 1. **[Pydantic Data Validation](./pydantic-data-validation-network-automation.md)** (Recommended Next)
-   - Turn loaded YAML and JSON into typed, validated Python objects
-   - Catch bad data before your automation reaches a device
-   - Encode your design rules, not just your data shapes
+    - Turn loaded YAML and JSON into typed, validated Python objects
+    - Catch bad data before your automation reaches a device
+    - Encode your design rules, not just your data shapes
 
 2. **[Jinja2 Configuration Templates](./jinja2-configuration-templates.md)**
-   - Combine validated data with Jinja2 templates
-   - Generate device configurations dynamically
-   - Template-driven automation
+    - Combine validated data with Jinja2 templates
+    - Generate device configurations dynamically
+    - Template-driven automation
 
 3. **[Nornir Fundamentals](./nornir-fundamentals.md)**
-   - Use JSON for result aggregation
-   - Parallel execution at scale
+    - Use JSON for result aggregation
+    - Parallel execution at scale
 
 4. **[Structured Logging for Network Automation](./structured-logging-network-automation.md)**
-   - Production logging patterns with JSON
-   - Observability and monitoring
+    - Production logging patterns with JSON
+    - Observability and monitoring
 
 ---
 

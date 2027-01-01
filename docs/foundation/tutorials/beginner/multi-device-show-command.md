@@ -1,7 +1,10 @@
 ---
 title: Multi-Device Show Commands
-description: Build on Tutorial #1 to collect show commands from multiple Cisco devices using CSV inventory and export to Excel with per-device error handling.
+description: "Build on Tutorial #1 to collect show commands from multiple Cisco devices using CSV inventory and export to Excel with per-device error handling."
 lesson_code: beginner/multi-device-show-command
+video_id: vOellzoollo
+video_cover: multi-device-show-command.jpg
+video_length: 13 minutes
 tags:
   - Beginner
   - Netmiko
@@ -59,9 +62,9 @@ pip install netmiko pandas openpyxl
 ### Required Access
 
 - **Multiple Cisco devices** (2 or more) with:
-  - SSH enabled
-  - Same credentials (or we'll show you how to handle different credentials)
-  - Reachable from your workstation
+    - SSH enabled
+    - Same credentials (or we'll show you how to handle different credentials)
+    - Reachable from your workstation
 
 ---
 
@@ -711,7 +714,7 @@ cisco_ios,10.1.1.2,admin,
 cisco_ios,10.1.1.3,admin,
 ```
 
-**Important**: Save this file in the **same directory** as your Python script.
+**Important**: Save this file in the **same directory** as your Python script. If you create it in Excel, choose **CSV (Comma delimited)**, not **CSV UTF-8**.
 
 ---
 
@@ -758,7 +761,18 @@ Collecting data from 3 device(s)...
   Connecting to 10.1.1.2...
   ✓ Success: 10.1.1.2 - 1 row(s) collected
   Connecting to 10.1.1.3...
-  ✗ Failed: 10.1.1.3 - Authentication failed
+  ✗ Failed: 10.1.1.3 - Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 10.1.1.3:22
+
+
+Authentication failed.
+
 
 ============================================================
 Exporting to Excel: multi_device_show_version.xlsx
@@ -769,7 +783,7 @@ Exporting to Excel: multi_device_show_version.xlsx
 ============================================================
 ```
 
-Notice that even though device `10.1.1.3` failed, the script continued and exported the two successful devices!
+Notice that even though device `10.1.1.3` failed, the script continued and exported the two successful devices! The lines under the failure are Netmiko's own explanation of what went wrong.
 
 ---
 
@@ -864,7 +878,19 @@ Progress indicators during long operations keep users informed:
 
 ---
 
-### Some Devices Fail with "Authentication failed"
+### "Missing required column in CSV"
+
+**Cause**: A column name in the first row doesn't match what the script expects, or the file was saved from Excel as **CSV UTF-8**. That format adds a hidden character before the first column name, so the script reports that `device_type` is missing even though you can see it.
+
+**Solution**:
+
+- Check the first row is exactly `device_type,host,username,secret`
+- In Excel, save the file as **CSV (Comma delimited)** instead
+- Or make the script accept both formats: `with open(csv_file, 'r', encoding='utf-8-sig') as file:`
+
+---
+
+### Some Devices Fail with "Authentication to device failed"
 
 **Cause**: Those devices have different credentials.
 
@@ -890,9 +916,9 @@ Progress indicators during long operations keep users informed:
 
 1. Verify you can manually SSH to at least one device
 2. Check the error messages—common issues:
-   - Wrong password
-   - Wrong device_type in CSV
-   - Devices unreachable
+    - Wrong password
+    - Wrong device_type in CSV
+    - Devices unreachable
 3. Test with just one device in the CSV first
 
 ---
@@ -944,9 +970,10 @@ for hostname, df in results.items():
 To avoid overwriting previous runs:
 
 ```python
+# Add with the other imports:
 from datetime import datetime
 
-# Add at the top of main():
+# In main(), replace the line excel_file = 'multi_device_show_version.xlsx' with:
 timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
 excel_file = f'multi_device_show_version_{timestamp}.xlsx'
 ```
@@ -974,44 +1001,44 @@ You've now mastered multi-device automation! Ready for the next challenge?
 **Continue Learning with These Tutorials:**
 
 1. **[Configuration Backup](./multi-device-config-backup.md)** (Complete the Beginner Path)
-   - Save device configurations to disk
-   - Build timestamped archives for version control
-   - Understand data persistence patterns
+    - Save device configurations to disk
+    - Build timestamped archives for version control
+    - Understand data persistence patterns
 
 2. **[Nornir Fundamentals](../intermediate/nornir-fundamentals.md)** (Intermediate)
-   - Learn a powerful framework for scaling automation
-   - Understand how industries run automation at scale
-   - Multi-threaded device operations (10x speed improvement)
+    - Learn a powerful framework for scaling automation
+    - Understand how industries run automation at scale
+    - Multi-threaded device operations (10x speed improvement)
 
 3. **[Enterprise Config Backup with Nornir](../intermediate/enterprise-config-backup-nornir.md)** (Intermediate)
-   - See the backup pattern scaled to production
-   - Integration with structured logging and error handling
-   - Real-world patterns used in enterprise deployments
+    - See the backup pattern scaled to production
+    - Integration with structured logging and error handling
+    - Real-world patterns used in enterprise deployments
 
     **Study Production Code:**
 
 4. **[Deep Dives](../../deep-dives/index.md)** — Review complete production tools
-   - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Learn parallel device collection and PoE intelligence
-   - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Study threading, configuration, and jump host support
+    - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Learn parallel device collection and PoE intelligence
+    - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Study threading, configuration, and jump host support
 
     **Ready to Deploy?**
 
 5. **[Script Library](../../../scripts/index.md)** — Deploy pre-built tools based on these patterns
-   - Credential vaulting with HashiCorp Vault
-   - Event-driven automation and webhooks
-   - GitOps workflows and CI/CD integration
-   - Container deployment and orchestration
+    - Credential vaulting with HashiCorp Vault
+    - Event-driven automation and webhooks
+    - GitOps workflows and CI/CD integration
+    - Container deployment and orchestration
 
 6. **[Deep Dives](../../deep-dives/index.md)** — Study production-grade tools:
-   - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Multi-threaded topology discovery
-   - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel port health collection
+    - [CDP Network Audit](../../deep-dives/cdp-audit.md) — Multi-threaded topology discovery
+    - [Access Switch Audit](../../deep-dives/access-switch-audit.md) — Parallel port health collection
 
 7. **Enhance This Script** — Practice by adding:
-   - Progress bars (using the `tqdm` library)
-   - Logging to file with the `logging` module
-   - Retry logic for failed devices
-   - Different commands for different device types
-   - Export to CSV in addition to Excel
+    - Progress bars (using the `tqdm` library)
+    - Logging to file with the `logging` module
+    - Retry logic for failed devices
+    - Different commands for different device types
+    - Export to CSV in addition to Excel
 
 ---
 

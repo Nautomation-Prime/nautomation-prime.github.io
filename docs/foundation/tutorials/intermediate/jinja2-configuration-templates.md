@@ -1525,20 +1525,20 @@ def validate_config(config):
 You've mastered the data modelling quartet (YAML + JSON + Pydantic + Jinja2)! Now apply these skills:
 
 1. **[The Capstone Project](../capstone/index.md)** (Recommended Next)
-   - Build a complete deployment pipeline that uses all four
-   - Intent → validation → rendering → deployment → proof → audit
+    - Build a complete deployment pipeline that uses all four
+    - Intent → validation → rendering → deployment → proof → audit
 
 2. **[Nornir Fundamentals](./nornir-fundamentals.md)**
-   - Use YAML inventories and Jinja2 templates
-   - Deploy configs at scale with parallel execution
+    - Use YAML inventories and Jinja2 templates
+    - Deploy configs at scale with parallel execution
 
 3. **[PyATS Fundamentals](./pyats-fundamentals.md)**
-   - Validate generated configs with PyATS
-   - Ensure templates produce correct output
+    - Validate generated configs with PyATS
+    - Ensure templates produce correct output
 
 4. **[Enterprise Config Backup with Nornir](./enterprise-config-backup-nornir.md)**
-   - Compare generated configs vs running configs
-   - Detect configuration drift
+    - Compare generated configs vs running configs
+    - Detect configuration drift
 
 ---
 

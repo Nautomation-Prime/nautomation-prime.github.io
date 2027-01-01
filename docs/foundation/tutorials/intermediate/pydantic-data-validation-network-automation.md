@@ -970,17 +970,17 @@ It's tempting to model all sixty fields a controller returns. Model the ones you
 You can now prove your data is correct before using it. Turn it into configuration:
 
 1. **[Jinja2 Configuration Templates](./jinja2-configuration-templates.md)** (Recommended Next)
-   - Render configs from the validated models you just built
-   - Attribute access and `StrictUndefined` for safe templates
+    - Render configs from the validated models you just built
+    - Attribute access and `StrictUndefined` for safe templates
 
 2. **[Health Checks and Pre-Flight Validation](./health-checks-pre-flight-validation.md)**
-   - Data validation is the first pre-flight gate; add the device-state ones
+    - Data validation is the first pre-flight gate; add the device-state ones
 
 3. **[Credential Management](./credential-management-network-automation.md)**
-   - Apply `pydantic-settings` and `SecretStr` to your secrets handling
+    - Apply `pydantic-settings` and `SecretStr` to your secrets handling
 
 4. **[Testing Network Automation](./testing-network-automation.md)**
-   - Prove your validation rules hold as the model evolves
+    - Prove your validation rules hold as the model evolves
 
 ---
 
